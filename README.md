@@ -2,9 +2,18 @@
 
 **Opportunity Structures and Integrity-Compliance Risks in Property-Related Corruption Cases Involving Frontline Public-Sector Personnel in Taiwan: A Judgment Content Analysis**
 
-論文題目全名：基層公務體系人員職務接觸財物型貪瀆案件之犯罪機會與廉政法遵風險——以官方起訴統計與裁判內容分析為中心。本 repository 只含裁判內容分析的公開資料，不含官方起訴統計部分。
+論文題目全名：基層公務體系人員職務接觸財物型貪瀆案件之犯罪機會與廉政法遵風險——以官方起訴統計與裁判內容分析為中心。第一輪（v1.0.0，本 repository 根目錄）只含裁判內容分析的公開資料，不含官方起訴統計部分；第二輪（v2.0.0，`round2/`）另含官方起訴統計整併檔。
 
 License: CC BY 4.0
+
+## 版本
+
+| 版本 | 位置 | 樣本 | Git tag |
+|---|---|---|---|
+| 第一輪 v1.0.0 | repository 根目錄（以下各節） | 39 件／42 actor-case；codebook v2.2 | [`v1.0.0`](https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study/tree/v1.0.0) |
+| 第二輪 v2.0.0 | [`round2/`](round2/README.md) | 73 件／83 actor-case／89 符合資格事件；codebook v3.0-final；研究期間 2016-08-01～2026-07-31 | [`v2.0.0`](https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study/tree/v2.0.0/round2) |
+
+第二輪為本研究最終分析資料版本，與第一輪的期間、納入規則與分析單位不同，兩輪數字不宜直接相減比較。第二輪說明、重現程式與引用方式見 [`round2/README.md`](round2/README.md)。以下各節描述第一輪資料，內容與 v1.0.0 相同。
 
 ## Overview
 
@@ -73,3 +82,7 @@ License: CC BY 4.0
 目前沒有正式發表資訊，也沒有 DOI。建議暫以下列格式引用，作者欄請研究者自行改為正式署名：
 
 > 杜雅涵. (2026). *taiwan-public-sector-corruption-opportunity-study* (Version 1.0.0) [Data set]. GitHub. https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study
+
+第二輪：
+
+> 杜雅涵. (2026). *taiwan-public-sector-corruption-opportunity-study* (Version 2.0.0) [Data set]. GitHub. https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study/tree/v2.0.0/round2

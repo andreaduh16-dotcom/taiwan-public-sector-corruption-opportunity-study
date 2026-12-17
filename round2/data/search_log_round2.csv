@@ -1,0 +1,679 @@
+seq,qid,agent,query,year_from,year_to,court,court_level,outcome_filter,sort,limit,returned,new,dup,saturated,note,ts,status,new_in_period,query_type
+1,T-侵占公有財物-105,main,侵占公有財物,105,105,,,,date,100,38,38,0,0,,2026-12-16T10:24:57,OK,13,single_phrase
+2,SA-侵占公有財物-105,SA,侵占公有財物,105,105,,,,date,100,38,0,38,0,,2026-12-16T10:25:36,OK,0,single_phrase
+3,SE-公款-105,SE,貪污治罪條例 侵占 公款,105,105,,,,date,100,24,22,2,0,,2026-12-16T10:25:45,OK,17,multi_term_sampling
+4,SE-公款-106,SE,貪污治罪條例 侵占 公款,106,106,,,,date,100,50,50,0,1,Parent window; split by court_level (see SE-公款-106-地院/高院/最高),2026-12-16T10:25:45,SATURATED_SPLIT,50,multi_term_sampling
+5,SE-公款-107,SE,貪污治罪條例 侵占 公款,107,107,,,,date,100,50,50,0,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:25:45,GAP_SATURATED,50,multi_term_sampling
+6,SF-庫存-105,SF,貪污治罪條例 侵占 庫存,105,105,,,,date,100,24,14,10,0,,2026-12-16T10:25:47,OK,12,multi_term_sampling
+7,SB-非公用私有財物-105,SB,非公用私有財物,105,105,,,,date,100,13,11,2,0,,2026-12-16T10:25:52,OK,6,single_phrase
+8,SC-擅提公款-105,SC,擅提公款,105,105,,,,date,100,18,7,11,0,FALLBACK: 工具自動斷詞為「擅提 公款」；inline結果，未存snippet/summary | 飽和者未再切窗,2026-12-16T10:26:09,FALLBACK,0,single_phrase
+9,SC-擅提公款-107,SC,擅提公款,107,107,,,,date,100,38,27,11,0,FALLBACK: 工具自動斷詞為「擅提 公款」 | 飽和者未再切窗,2026-12-16T10:26:10,FALLBACK,27,single_phrase
+10,SC-擅提公款-108,SC,擅提公款,108,108,,,,date,100,50,50,0,1,FALLBACK: 工具自動斷詞為「擅提 公款」 | 飽和者未再切窗,2026-12-16T10:26:10,FALLBACK,50,single_phrase
+11,SD-4I1阿-105,SD,貪污治罪條例第4條第1項第1款,105,105,,,,date,100,44,11,33,0,,2026-12-16T10:26:14,OK,3,single_phrase
+12,SD-4I1中-105,SD,貪污治罪條例第四條第一項第一款,105,105,,,,date,100,9,4,5,0,,2026-12-16T10:26:14,OK,2,single_phrase
+13,SD-6I3阿-105,SD,貪污治罪條例第6條第1項第3款,105,105,,,,date,100,17,7,10,0,,2026-12-16T10:26:14,OK,2,single_phrase
+14,SD-6I3中-105,SD,貪污治罪條例第六條第一項第三款,105,105,,,,date,100,1,0,1,0,,2026-12-16T10:26:14,OK,0,single_phrase
+15,SB-非公用私有財物-106,SB,非公用私有財物,106,106,,,,date,100,4,3,1,0,,2026-12-16T10:26:18,OK,3,single_phrase
+16,SA-侵占公有財物-106,SA,侵占公有財物,106,106,,,,date,100,25,19,6,0,,2026-12-16T10:26:30,OK,19,single_phrase
+17,SC-擅提公款-108-地院,SC,擅提公款,108,108,,地方法院,,date,100,50,20,30,1,FALLBACK: 工具自動斷詞為「擅提 公款」 | 飽和者未再切窗,2026-12-16T10:26:30,FALLBACK,20,single_phrase
+18,SA-侵占公有財物-107,SA,侵占公有財物,107,107,,,,date,100,22,18,4,0,,2026-12-16T10:26:30,OK,18,single_phrase
+19,SC-擅提公款-108-高院,SC,擅提公款,108,108,,高等法院,,date,100,40,21,19,0,FALLBACK: 工具自動斷詞為「擅提 公款」 | 飽和者未再切窗,2026-12-16T10:26:30,FALLBACK,21,single_phrase
+20,SA-侵占公有財物-110,SA,侵占公有財物,110,110,,,,date,100,28,28,0,0,,2026-12-16T10:26:30,OK,28,single_phrase
+21,SC-擅提公款-108-最高,SC,擅提公款,108,108,,最高法院,,date,100,1,0,1,0,FALLBACK: 工具自動斷詞為「擅提 公款」 | 飽和者未再切窗,2026-12-16T10:26:30,FALLBACK,0,single_phrase
+22,SC-擅提公款-109,SC,擅提公款,109,109,,,,date,100,50,50,0,1,FALLBACK: 工具自動斷詞為「擅提 公款」 | 飽和者未再切窗,2026-12-16T10:26:31,FALLBACK,50,single_phrase
+23,SF-庫存-106,SF,貪污治罪條例 侵占 庫存,106,106,,,,date,100,28,19,9,0,,2026-12-16T10:26:32,OK,19,multi_term_sampling
+24,SF-庫存-107,SF,貪污治罪條例 侵占 庫存,107,107,,,,date,100,32,17,15,0,,2026-12-16T10:26:32,OK,17,multi_term_sampling
+25,SF-庫存-108,SF,貪污治罪條例 侵占 庫存,108,108,,,,date,100,50,44,6,1,,2026-12-16T10:26:32,SATURATED_SPLIT,44,multi_term_sampling
+26,SF-庫存-109,SF,貪污治罪條例 侵占 庫存,109,109,,,,date,100,50,46,4,1,,2026-12-16T10:26:32,SATURATED_SPLIT,46,multi_term_sampling
+27,SF-庫存-110,SF,貪污治罪條例 侵占 庫存,110,110,,,,date,100,50,44,6,1,,2026-12-16T10:26:32,GAP_SATURATED,44,multi_term_sampling
+28,SF-庫存-111,SF,貪污治罪條例 侵占 庫存,111,111,,,,date,100,50,50,0,1,,2026-12-16T10:26:32,GAP_SATURATED,50,multi_term_sampling
+29,SF-庫存-112,SF,貪污治罪條例 侵占 庫存,112,112,,,,date,100,50,50,0,1,,2026-12-16T10:26:32,GAP_SATURATED,50,multi_term_sampling
+30,SF-庫存-113,SF,貪污治罪條例 侵占 庫存,113,113,,,,date,100,50,50,0,1,,2026-12-16T10:26:32,GAP_SATURATED,50,multi_term_sampling
+31,SF-庫存-114,SF,貪污治罪條例 侵占 庫存,114,114,,,,date,100,50,50,0,1,,2026-12-16T10:26:32,GAP_SATURATED,50,multi_term_sampling
+32,SF-庫存-115,SF,貪污治罪條例 侵占 庫存,115,115,,,,date,100,50,50,0,1,,2026-12-16T10:26:32,GAP_SATURATED,0,multi_term_sampling
+33,SB-非公用私有財物-107,SB,非公用私有財物,107,107,,,,date,100,9,5,4,0,,2026-12-16T10:26:37,OK,5,single_phrase
+34,SB-非公用私有財物-108,SB,非公用私有財物,108,108,,,,date,100,10,7,3,0,,2026-12-16T10:26:37,OK,7,single_phrase
+35,SA-侵占公有財物-108,SA,侵占公有財物,108,108,,,,date,100,20,14,6,0,"DERIVED: actual query window 108-109 returned 36 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,14,single_phrase
+36,SA-侵占公有財物-109,SA,侵占公有財物,109,109,,,,date,100,16,13,3,0,"DERIVED: actual query window 108-109 returned 36 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,13,single_phrase
+37,SA-侵占公有財物-111,SA,侵占公有財物,111,111,,,,date,100,31,25,6,0,"DERIVED: actual query window 111-112 returned 49 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,25,single_phrase
+38,SA-侵占公有財物-112,SA,侵占公有財物,112,112,,,,date,100,18,15,3,0,"DERIVED: actual query window 111-112 returned 49 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,15,single_phrase
+39,SA-侵占公有財物-113,SA,侵占公有財物,113,113,,,,date,100,13,10,3,0,"DERIVED: actual query window 113-115 returned 48 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,10,single_phrase
+40,SA-侵占公有財物-114,SA,侵占公有財物,114,114,,,,date,100,21,18,3,0,"DERIVED: actual query window 113-115 returned 48 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,18,single_phrase
+41,SA-侵占公有財物-115,SA,侵占公有財物,115,115,,,,date,100,14,11,3,0,"DERIVED: actual query window 113-115 returned 48 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,8,single_phrase
+42,SA-侵占公用財物-105,SA,侵占公用財物,105,105,,,,date,100,1,0,1,0,"DERIVED: actual query window 105-115 returned 33 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,0,single_phrase
+43,SA-侵占公用財物-106,SA,侵占公用財物,106,106,,,,date,100,3,0,3,0,"DERIVED: actual query window 105-115 returned 33 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,0,single_phrase
+44,SA-侵占公用財物-107,SA,侵占公用財物,107,107,,,,date,100,4,2,2,0,"DERIVED: actual query window 105-115 returned 33 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,2,single_phrase
+45,SA-侵占公用財物-108,SA,侵占公用財物,108,108,,,,date,100,3,2,1,0,"DERIVED: actual query window 105-115 returned 33 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,2,single_phrase
+46,SA-侵占公用財物-109,SA,侵占公用財物,109,109,,,,date,100,1,0,1,0,"DERIVED: actual query window 105-115 returned 33 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,0,single_phrase
+47,SA-侵占公用財物-110,SA,侵占公用財物,110,110,,,,date,100,5,2,3,0,"DERIVED: actual query window 105-115 returned 33 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,2,single_phrase
+48,SA-侵占公用財物-111,SA,侵占公用財物,111,111,,,,date,100,6,1,5,0,"DERIVED: actual query window 105-115 returned 33 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,1,single_phrase
+49,SA-侵占公用財物-112,SA,侵占公用財物,112,112,,,,date,100,5,5,0,0,"DERIVED: actual query window 105-115 returned 33 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,5,single_phrase
+50,SA-侵占公用財物-113,SA,侵占公用財物,113,113,,,,date,100,1,1,0,0,"DERIVED: actual query window 105-115 returned 33 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,1,single_phrase
+51,SA-侵占公用財物-114,SA,侵占公用財物,114,114,,,,date,100,2,0,2,0,"DERIVED: actual query window 105-115 returned 33 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:42,DERIVED,0,single_phrase
+52,SA-侵占公用財物-115,SA,侵占公用財物,115,115,,,,date,100,2,0,2,0,"DERIVED: actual query window 105-115 returned 33 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:26:43,DERIVED,0,single_phrase
+53,SB-非公用私有財物-109,SB,非公用私有財物,109,109,,,,date,100,9,5,4,0,,2026-12-16T10:26:45,OK,5,single_phrase
+54,SB-非公用私有財物-110,SB,非公用私有財物,110,110,,,,date,100,7,3,4,0,,2026-12-16T10:26:52,OK,3,single_phrase
+55,SE-公款-108,SE,貪污治罪條例 侵占 公款,108,108,,,,date,100,50,14,36,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:26:53,GAP_SATURATED,14,multi_term_sampling
+56,SE-公款-109,SE,貪污治罪條例 侵占 公款,109,109,,,,date,100,50,19,31,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:26:53,GAP_SATURATED,19,multi_term_sampling
+57,SE-公款-110,SE,貪污治罪條例 侵占 公款,110,110,,,,date,100,50,24,26,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:26:53,GAP_SATURATED,24,multi_term_sampling
+58,SE-公款-111,SE,貪污治罪條例 侵占 公款,111,111,,,,date,100,50,26,24,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:26:53,GAP_SATURATED,26,multi_term_sampling
+59,SE-公款-112,SE,貪污治罪條例 侵占 公款,112,112,,,,date,100,50,31,19,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:26:53,GAP_SATURATED,31,multi_term_sampling
+60,SE-公款-113,SE,貪污治罪條例 侵占 公款,113,113,,,,date,100,50,25,25,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:26:53,GAP_SATURATED,25,multi_term_sampling
+61,SE-公款-114,SE,貪污治罪條例 侵占 公款,114,114,,,,date,100,50,15,35,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:26:53,GAP_SATURATED,15,multi_term_sampling
+62,SE-公款-115,SE,貪污治罪條例 侵占 公款,115,115,,,,date,100,50,24,26,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:26:53,GAP_SATURATED,0,multi_term_sampling
+63,SB-非公用私有財物-111,SB,非公用私有財物,111,111,,,,date,100,23,13,10,0,,2026-12-16T10:27:13,OK,13,single_phrase
+64,SA-竊取公有財物-105,SA,竊取公有財物,105,105,,,,date,100,12,6,6,0,"DERIVED: actual query window 105-115 returned 45 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:15,DERIVED,5,single_phrase
+65,SA-竊取公有財物-106,SA,竊取公有財物,106,106,,,,date,100,6,4,2,0,"DERIVED: actual query window 105-115 returned 45 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:15,DERIVED,4,single_phrase
+66,SA-竊取公有財物-107,SA,竊取公有財物,107,107,,,,date,100,4,3,1,0,"DERIVED: actual query window 105-115 returned 45 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:15,DERIVED,3,single_phrase
+67,SA-竊取公有財物-108,SA,竊取公有財物,108,108,,,,date,100,2,2,0,0,"DERIVED: actual query window 105-115 returned 45 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:15,DERIVED,2,single_phrase
+68,SA-竊取公有財物-109,SA,竊取公有財物,109,109,,,,date,100,1,1,0,0,"DERIVED: actual query window 105-115 returned 45 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:15,DERIVED,1,single_phrase
+69,SA-竊取公有財物-110,SA,竊取公有財物,110,110,,,,date,100,6,5,1,0,"DERIVED: actual query window 105-115 returned 45 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:15,DERIVED,5,single_phrase
+70,SA-竊取公有財物-111,SA,竊取公有財物,111,111,,,,date,100,4,2,2,0,"DERIVED: actual query window 105-115 returned 45 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:15,DERIVED,2,single_phrase
+71,SA-竊取公有財物-112,SA,竊取公有財物,112,112,,,,date,100,3,3,0,0,"DERIVED: actual query window 105-115 returned 45 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:15,DERIVED,3,single_phrase
+72,SA-竊取公有財物-113,SA,竊取公有財物,113,113,,,,date,100,1,1,0,0,"DERIVED: actual query window 105-115 returned 45 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:15,DERIVED,1,single_phrase
+73,SA-竊取公有財物-114,SA,竊取公有財物,114,114,,,,date,100,4,3,1,0,"DERIVED: actual query window 105-115 returned 45 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:15,DERIVED,3,single_phrase
+74,SA-竊取公有財物-115,SA,竊取公有財物,115,115,,,,date,100,2,2,0,0,"DERIVED: actual query window 105-115 returned 45 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:15,DERIVED,1,single_phrase
+75,SA-竊取公用財物-105,SA,竊取公用財物,105,105,,,,date,100,2,0,2,0,"DERIVED: actual query window 105-115 returned 11 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:16,DERIVED,0,single_phrase
+76,SA-竊取公用財物-106,SA,竊取公用財物,106,106,,,,date,100,4,2,2,0,"DERIVED: actual query window 105-115 returned 11 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:16,DERIVED,2,single_phrase
+77,SA-竊取公用財物-107,SA,竊取公用財物,107,107,,,,date,100,2,1,1,0,"DERIVED: actual query window 105-115 returned 11 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:16,DERIVED,1,single_phrase
+78,SA-竊取公用財物-108,SA,竊取公用財物,108,108,,,,date,100,1,0,1,0,"DERIVED: actual query window 105-115 returned 11 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:16,DERIVED,0,single_phrase
+79,SA-竊取公用財物-109,SA,竊取公用財物,109,109,,,,date,100,1,0,1,0,"DERIVED: actual query window 105-115 returned 11 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:16,DERIVED,0,single_phrase
+80,SA-竊取公用財物-110,SA,竊取公用財物,110,110,,,,date,100,0,0,0,0,"DERIVED: actual query window 105-115 returned 11 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:16,DERIVED,0,single_phrase
+81,SA-竊取公用財物-111,SA,竊取公用財物,111,111,,,,date,100,0,0,0,0,"DERIVED: actual query window 105-115 returned 11 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:16,DERIVED,0,single_phrase
+82,SA-竊取公用財物-112,SA,竊取公用財物,112,112,,,,date,100,0,0,0,0,"DERIVED: actual query window 105-115 returned 11 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:16,DERIVED,0,single_phrase
+83,SA-竊取公用財物-113,SA,竊取公用財物,113,113,,,,date,100,1,1,0,0,"DERIVED: actual query window 105-115 returned 11 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:16,DERIVED,1,single_phrase
+84,SA-竊取公用財物-114,SA,竊取公用財物,114,114,,,,date,100,0,0,0,0,"DERIVED: actual query window 105-115 returned 11 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:16,DERIVED,0,single_phrase
+85,SA-竊取公用財物-115,SA,竊取公用財物,115,115,,,,date,100,0,0,0,0,"DERIVED: actual query window 105-115 returned 11 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:27:16,DERIVED,0,single_phrase
+86,SA-公有器材貪污-105_115,SA,公有器材 貪污治罪條例,105,115,,,,date,100,50,43,7,1,WINDOW SATURATED -> split further,2026-12-16T10:27:16,SATURATED_SPLIT,26,multi_term_sampling
+87,SA-公用器材貪污-105_115,SA,公用器材 貪污治罪條例,105,115,,,,date,100,50,31,19,1,WINDOW SATURATED -> split further,2026-12-16T10:27:16,SATURATED_SPLIT,31,multi_term_sampling
+88,SD-4I1阿-106,SD,貪污治罪條例第4條第1項第1款,106,106,,,,date,100,30,5,25,0,,2026-12-16T10:27:19,OK,5,single_phrase
+89,SD-4I1阿-107,SD,貪污治罪條例第4條第1項第1款,107,107,,,,date,100,27,5,22,0,,2026-12-16T10:27:19,OK,5,single_phrase
+90,SD-4I1阿-108,SD,貪污治罪條例第4條第1項第1款,108,108,,,,date,100,24,2,22,0,,2026-12-16T10:27:19,OK,2,single_phrase
+91,SD-4I1阿-110,SD,貪污治罪條例第4條第1項第1款,110,110,,,,date,100,35,7,28,0,,2026-12-16T10:27:19,OK,7,single_phrase
+92,SB-非公用私有財物-112,SB,非公用私有財物,112,112,,,,date,100,10,4,6,0,,2026-12-16T10:27:25,OK,4,single_phrase
+93,SE-公款-106-地院,SE,貪污治罪條例 侵占 公款,106,106,,地方法院,,date,100,50,46,4,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:27:33,GAP_SATURATED,46,multi_term_sampling
+94,SE-公款-106-高院,SE,貪污治罪條例 侵占 公款,106,106,,高等法院,,date,100,40,20,20,0,,2026-12-16T10:27:33,OK,20,multi_term_sampling
+95,SE-公款-106-最高,SE,貪污治罪條例 侵占 公款,106,106,,最高法院,,date,100,24,12,12,0,,2026-12-16T10:27:34,OK,12,multi_term_sampling
+96,SB-非公用私有財物-113,SB,非公用私有財物,113,113,,,,date,100,9,9,0,0,,2026-12-16T10:27:34,OK,9,single_phrase
+97,SD-4I1阿-109,SD,貪污治罪條例第4條第1項第1款,109,109,,,,date,100,20,7,13,0,"DERIVED: actual API call was window 108-109 (returned 44, unsaturated, limit=100, sort=date); split locally by judgment-date year; no separate per-year call",2026-12-16T10:27:42,DERIVED,7,single_phrase
+98,SB-非公用私有財物-114,SB,非公用私有財物,114,114,,,,date,100,13,11,2,0,,2026-12-16T10:27:42,OK,11,single_phrase
+99,SC-擅提公款-106,SC,擅提公款,106,106,,,,date,100,0,0,0,0,FALLBACK: 跑2次皆0筆且無自動斷詞重查；異常(106年度疑似索引缺口) | 飽和者未再切窗,2026-12-16T10:27:45,FALLBACK,0,single_phrase
+100,SC-擅提公款-106-空白變體,SC,擅提 公款,106,106,,,,date,100,0,0,0,0,FALLBACK: 診斷用：手動斷詞仍0筆 | 飽和者未再切窗,2026-12-16T10:27:45,FALLBACK,0,multi_term_sampling
+101,SC-擅提公款-110,SC,擅提公款,110,110,,,,date,100,50,33,17,1,FALLBACK: 工具自動斷詞為「擅提 公款」 | 飽和者未再切窗,2026-12-16T10:27:45,FALLBACK,33,single_phrase
+102,SC-擅提公款-111,SC,擅提公款,111,111,,,,date,100,1,0,1,0,FALLBACK: 原詞精確命中1筆，故工具未自動斷詞（與他年度語意不同） | 飽和者未再切窗,2026-12-16T10:27:45,FALLBACK,0,single_phrase
+103,SC-擅提公款-112,SC,擅提公款,112,112,,,,date,100,50,40,10,1,FALLBACK: 工具自動斷詞為「擅提 公款」 | 飽和者未再切窗,2026-12-16T10:27:45,FALLBACK,40,single_phrase
+104,SC-擅提公款-113,SC,擅提公款,113,113,,,,date,100,50,38,12,1,FALLBACK: 工具自動斷詞為「擅提 公款」 | 飽和者未再切窗,2026-12-16T10:27:45,FALLBACK,38,single_phrase
+105,SC-擅提公款-114,SC,擅提公款,114,114,,,,date,100,50,39,11,1,FALLBACK: 工具自動斷詞為「擅提 公款」 | 飽和者未再切窗,2026-12-16T10:27:46,FALLBACK,39,single_phrase
+106,SC-擅提公款-115,SC,擅提公款,115,115,,,,date,100,50,27,23,1,FALLBACK: 工具自動斷詞為「擅提 公款」 | 飽和者未再切窗,2026-12-16T10:27:46,FALLBACK,15,single_phrase
+107,SB-非公用私有財物-115,SB,非公用私有財物,115,115,,,,date,100,7,3,4,0,,2026-12-16T10:27:50,OK,2,single_phrase
+108,SD-4I1阿-111,SD,貪污治罪條例第4條第1項第1款,111,111,,,,date,100,35,3,32,0,,2026-12-16T10:27:58,OK,3,single_phrase
+109,SD-4I1阿-112,SD,貪污治罪條例第4條第1項第1款,112,112,,,,date,100,26,3,23,0,,2026-12-16T10:27:58,OK,3,single_phrase
+110,SA-公用器材貪污-105_109,SA,公用器材 貪污治罪條例,105,109,,,,date,100,50,32,18,1,WINDOW SATURATED -> split further,2026-12-16T10:28:02,SATURATED_SPLIT,32,multi_term_sampling
+111,SA-公用器材貪污-110,SA,公用器材 貪污治罪條例,110,110,,,,date,100,5,0,5,0,"DERIVED: actual query window 110-115 returned 46 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:28:03,DERIVED,0,multi_term_sampling
+112,SA-公用器材貪污-111,SA,公用器材 貪污治罪條例,111,111,,,,date,100,5,0,5,0,"DERIVED: actual query window 110-115 returned 46 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:28:03,DERIVED,0,multi_term_sampling
+113,SA-公用器材貪污-112,SA,公用器材 貪污治罪條例,112,112,,,,date,100,8,0,8,0,"DERIVED: actual query window 110-115 returned 46 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:28:03,DERIVED,0,multi_term_sampling
+114,SA-公用器材貪污-113,SA,公用器材 貪污治罪條例,113,113,,,,date,100,11,0,11,0,"DERIVED: actual query window 110-115 returned 46 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:28:03,DERIVED,0,multi_term_sampling
+115,SA-公用器材貪污-114,SA,公用器材 貪污治罪條例,114,114,,,,date,100,7,0,7,0,"DERIVED: actual query window 110-115 returned 46 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:28:03,DERIVED,0,multi_term_sampling
+116,SA-公用器材貪污-115,SA,公用器材 貪污治罪條例,115,115,,,,date,100,10,0,10,0,"DERIVED: actual query window 110-115 returned 46 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:28:03,DERIVED,0,multi_term_sampling
+117,SA-公有器材貪污-107,SA,公有器材 貪污治罪條例,107,107,,,,date,100,21,3,18,0,,2026-12-16T10:28:03,OK,3,multi_term_sampling
+118,SD-4I1阿-113,SD,貪污治罪條例第4條第1項第1款,113,113,,,,date,100,20,6,14,0,"DERIVED: actual API call was window 112-113 (returned 46, unsaturated, limit=100, sort=date); split locally by judgment-date year; no separate per-year call",2026-12-16T10:28:13,DERIVED,6,single_phrase
+119,SD-4I1阿-114,SD,貪污治罪條例第4條第1項第1款,114,114,,,,date,100,35,10,25,0,,2026-12-16T10:28:13,OK,10,single_phrase
+120,SD-4I1阿-115,SD,貪污治罪條例第4條第1項第1款,115,115,,,,date,100,32,9,23,0,,2026-12-16T10:28:13,OK,5,single_phrase
+121,SF-庫存-108-地院,SF,貪污治罪條例 侵占 庫存,108,108,,地方法院,,date,100,50,26,24,1,,2026-12-16T10:28:16,GAP_SATURATED,26,multi_term_sampling
+122,SF-庫存-109-地院,SF,貪污治罪條例 侵占 庫存,109,109,,地方法院,,date,100,50,14,36,1,,2026-12-16T10:28:16,GAP_SATURATED,14,multi_term_sampling
+123,SF-庫存-108-高院,SF,貪污治罪條例 侵占 庫存,108,108,,高等法院,,date,100,50,19,31,1,,2026-12-16T10:28:16,GAP_SATURATED,19,multi_term_sampling
+124,SF-庫存-109-高院,SF,貪污治罪條例 侵占 庫存,109,109,,高等法院,,date,100,50,29,21,1,,2026-12-16T10:28:16,GAP_SATURATED,29,multi_term_sampling
+125,SF-庫存-108-最高,SF,貪污治罪條例 侵占 庫存,108,108,,最高法院,,date,100,14,10,4,0,,2026-12-16T10:28:16,OK,10,multi_term_sampling
+126,SF-庫存-109-最高,SF,貪污治罪條例 侵占 庫存,109,109,,最高法院,,date,100,13,10,3,0,,2026-12-16T10:28:16,OK,10,multi_term_sampling
+127,SC-貪5-1-1-105,SC,貪污治罪條例第5條第1項第1款,105,105,,,,date,100,1,0,1,0,原詞精確命中,2026-12-16T10:28:33,OK,0,single_phrase
+128,SC-貪5-1-1-106,SC,貪污治罪條例第5條第1項第1款,106,106,,,,date,100,0,0,0,0,FALLBACK-JUNK: 原詞精確命中0筆；工具自動斷詞為「貪污治罪條例 條第」回傳50筆(達上限)，屬斷詞假象(等同全部貪污條例裁判)，未登錄hits、未細分,2026-12-16T10:28:33,FALLBACK,0,single_phrase
+129,SC-貪5-1-1-107,SC,貪污治罪條例第5條第1項第1款,107,107,,,,date,100,0,0,0,0,FALLBACK-JUNK: 原詞精確命中0筆；工具自動斷詞為「貪污治罪條例 條第」回傳50筆(達上限)，屬斷詞假象(等同全部貪污條例裁判)，未登錄hits、未細分,2026-12-16T10:28:33,FALLBACK,0,single_phrase
+130,SC-貪5-1-1-108,SC,貪污治罪條例第5條第1項第1款,108,108,,,,date,100,0,0,0,0,FALLBACK-JUNK: 原詞精確命中0筆；工具自動斷詞為「貪污治罪條例 條第」回傳50筆(達上限)，屬斷詞假象(等同全部貪污條例裁判)，未登錄hits、未細分,2026-12-16T10:28:33,FALLBACK,0,single_phrase
+131,SC-貪5-1-1-109,SC,貪污治罪條例第5條第1項第1款,109,109,,,,date,100,0,0,0,0,FALLBACK-JUNK: 原詞精確命中0筆；工具自動斷詞為「貪污治罪條例 條第」回傳50筆(達上限)，屬斷詞假象(等同全部貪污條例裁判)，未登錄hits、未細分,2026-12-16T10:28:33,FALLBACK,0,single_phrase
+132,SC-貪5-1-1-110,SC,貪污治罪條例第5條第1項第1款,110,110,,,,date,100,0,0,0,0,FALLBACK-JUNK: 原詞精確命中0筆；工具自動斷詞為「貪污治罪條例 條第」回傳50筆(達上限)，屬斷詞假象(等同全部貪污條例裁判)，未登錄hits、未細分,2026-12-16T10:28:33,FALLBACK,0,single_phrase
+133,SC-貪5-1-1-111,SC,貪污治罪條例第5條第1項第1款,111,111,,,,date,100,0,0,0,0,FALLBACK-JUNK: 原詞精確命中0筆；工具自動斷詞為「貪污治罪條例 條第」回傳50筆(達上限)，屬斷詞假象(等同全部貪污條例裁判)，未登錄hits、未細分,2026-12-16T10:28:33,FALLBACK,0,single_phrase
+134,SD-6I3阿-106,SD,貪污治罪條例第6條第1項第3款,106,106,,,,date,100,11,4,7,0,"DERIVED: actual API call was window 105-106 (returned 28, unsaturated, limit=100, sort=date); split locally by judgment-date year; no separate per-year call",2026-12-16T10:28:37,DERIVED,4,single_phrase
+135,SD-6I3阿-107,SD,貪污治罪條例第6條第1項第3款,107,107,,,,date,100,15,7,8,0,"DERIVED: actual API call was window 107-108 (returned 30, unsaturated, limit=100, sort=date); split locally by judgment-date year; no separate per-year call",2026-12-16T10:28:37,DERIVED,7,single_phrase
+136,SD-6I3阿-108,SD,貪污治罪條例第6條第1項第3款,108,108,,,,date,100,15,3,12,0,"DERIVED: actual API call was window 107-108 (returned 30, unsaturated, limit=100, sort=date); split locally by judgment-date year; no separate per-year call",2026-12-16T10:28:37,DERIVED,3,single_phrase
+137,SD-6I3阿-109,SD,貪污治罪條例第6條第1項第3款,109,109,,,,date,100,16,3,13,0,"DERIVED: actual API call was window 109-110 (returned 37, unsaturated, limit=100, sort=date); split locally by judgment-date year; no separate per-year call",2026-12-16T10:28:37,DERIVED,3,single_phrase
+138,SD-6I3阿-110,SD,貪污治罪條例第6條第1項第3款,110,110,,,,date,100,21,10,11,0,"DERIVED: actual API call was window 109-110 (returned 37, unsaturated, limit=100, sort=date); split locally by judgment-date year; no separate per-year call",2026-12-16T10:28:37,DERIVED,10,single_phrase
+139,SD-6I3阿-113,SD,貪污治罪條例第6條第1項第3款,113,113,,,,date,100,15,5,10,0,"DERIVED: actual API call was window 113-114 (returned 35, unsaturated, limit=100, sort=date); split locally by judgment-date year; no separate per-year call",2026-12-16T10:28:37,DERIVED,5,single_phrase
+140,SD-6I3阿-114,SD,貪污治罪條例第6條第1項第3款,114,114,,,,date,100,20,8,12,0,"DERIVED: actual API call was window 113-114 (returned 35, unsaturated, limit=100, sort=date); split locally by judgment-date year; no separate per-year call",2026-12-16T10:28:37,DERIVED,8,single_phrase
+141,SD-6I3阿-115,SD,貪污治罪條例第6條第1項第3款,115,115,,,,date,100,14,6,8,0,"DERIVED: actual API call was window 114-115 (returned 34, unsaturated, limit=100, sort=date); split locally by judgment-date year; no separate per-year call",2026-12-16T10:28:38,DERIVED,6,single_phrase
+142,SB2-侵占職務上持有-105-115,SB2,侵占職務上持有,105,115,,,,date,50,50,17,33,1,server capped limit at 50,2026-12-16T10:28:52,SATURATED_SPLIT,8,single_phrase
+143,SB2-侵佔職務上持有-105-115,SB2,侵佔職務上持有,105,115,,,,date,50,50,50,0,1,server capped limit at 50; server auto-segmented query to '侵佔 職務 持有' (original had 0 hits),2026-12-16T10:28:52,SATURATED_SPLIT,41,single_phrase
+144,SB2-職務上持有之非公用私有-105-115,SB2,職務上持有之非公用私有,105,115,,,,date,50,50,3,47,1,server capped limit at 50,2026-12-16T10:28:52,SATURATED_SPLIT,3,single_phrase
+145,SC-貪5-1-1-112,SC,貪污治罪條例第5條第1項第1款,112,112,,,,date,100,0,0,0,0,FALLBACK-JUNK: 原詞精確命中0筆；工具自動斷詞為「貪污治罪條例 條第」回傳50筆(達上限)，屬斷詞假象(等同全部貪污條例裁判)，未登錄hits、未細分,2026-12-16T10:28:53,FALLBACK,0,single_phrase
+146,SC-貪5-1-1-113,SC,貪污治罪條例第5條第1項第1款,113,113,,,,date,100,0,0,0,0,FALLBACK-JUNK: 原詞精確命中0筆；工具自動斷詞為「貪污治罪條例 條第」回傳50筆(達上限)，屬斷詞假象(等同全部貪污條例裁判)，未登錄hits、未細分,2026-12-16T10:28:53,FALLBACK,0,single_phrase
+147,SC-貪5-1-1-114,SC,貪污治罪條例第5條第1項第1款,114,114,,,,date,100,0,0,0,0,FALLBACK-JUNK: 原詞精確命中0筆；工具自動斷詞為「貪污治罪條例 條第」回傳50筆(達上限)，屬斷詞假象(等同全部貪污條例裁判)，未登錄hits、未細分,2026-12-16T10:28:53,FALLBACK,0,single_phrase
+148,SC-貪5-1-1-115,SC,貪污治罪條例第5條第1項第1款,115,115,,,,date,100,0,0,0,0,FALLBACK-JUNK: 原詞精確命中0筆；工具自動斷詞為「貪污治罪條例 條第」回傳50筆(達上限)，屬斷詞假象(等同全部貪污條例裁判)，未登錄hits、未細分,2026-12-16T10:28:53,FALLBACK,0,single_phrase
+149,SF-拾得物-105_115,SF,貪污治罪條例 侵占 拾得物,105,115,,,,date,100,50,21,29,1,,2026-12-16T10:29:02,GAP_SATURATED,0,multi_term_sampling
+150,SF-遺失物-105_115,SF,貪污治罪條例 侵占 遺失物,105,115,,,,date,100,50,15,35,1,,2026-12-16T10:29:02,GAP_SATURATED,15,multi_term_sampling
+151,SF-扣押物-105_115,SF,貪污治罪條例 侵占 扣押物,105,115,,,,date,100,50,4,46,1,,2026-12-16T10:29:02,GAP_SATURATED,0,multi_term_sampling
+152,SF-贓物庫-105_115,SF,貪污治罪條例 侵占 贓物庫,105,115,,,,date,100,50,2,48,1,,2026-12-16T10:29:02,GAP_SATURATED,0,multi_term_sampling
+153,SF-資源回收-105_115,SF,貪污治罪條例 侵占 資源回收,105,115,,,,date,100,50,15,35,1,,2026-12-16T10:29:02,GAP_SATURATED,15,multi_term_sampling
+154,SF-清潔隊-105_115,SF,貪污治罪條例 侵占 清潔隊,105,115,,,,date,100,50,8,42,1,,2026-12-16T10:29:02,GAP_SATURATED,0,multi_term_sampling
+155,SF-竊取公物-105_115,SF,貪污治罪條例 竊取 公物,105,115,,,,date,100,50,8,42,1,,2026-12-16T10:29:02,GAP_SATURATED,0,multi_term_sampling
+156,SF-油料-105_115,SF,貪污治罪條例 侵占 油料,105,115,,,,date,100,50,1,49,1,,2026-12-16T10:29:02,GAP_SATURATED,0,multi_term_sampling
+157,SD-6I3阿-111,SD,貪污治罪條例第6條第1項第3款,111,111,,,,date,100,36,11,25,0,,2026-12-16T10:29:12,OK,11,single_phrase
+158,SD-6I3阿-112,SD,貪污治罪條例第6條第1項第3款,112,112,,,,date,100,14,4,10,0,"DERIVED: actual API call was window 112-113 (returned 29, unsaturated, limit=100, sort=date); split locally by judgment-date year; no separate per-year call",2026-12-16T10:29:12,DERIVED,4,single_phrase
+159,SD-4I1中-106,SD,貪污治罪條例第四條第一項第一款,106,106,,,,date,100,3,0,3,0,"DERIVED: actual API call was window 105-115 (returned 19, unsaturated, limit=100, sort=date; result shown inline, fields transcribed by hand without snippet/summary); split by judgment-date year; no separate per-year call",2026-12-16T10:29:12,DERIVED,0,single_phrase
+160,SD-4I1中-107,SD,貪污治罪條例第四條第一項第一款,107,107,,,,date,100,0,0,0,0,"DERIVED: actual API call was window 105-115 (returned 19, unsaturated, limit=100, sort=date; result shown inline, fields transcribed by hand without snippet/summary); split by judgment-date year; no separate per-year call",2026-12-16T10:29:12,DERIVED,0,single_phrase
+161,SD-4I1中-108,SD,貪污治罪條例第四條第一項第一款,108,108,,,,date,100,0,0,0,0,"DERIVED: actual API call was window 105-115 (returned 19, unsaturated, limit=100, sort=date; result shown inline, fields transcribed by hand without snippet/summary); split by judgment-date year; no separate per-year call",2026-12-16T10:29:12,DERIVED,0,single_phrase
+162,SD-4I1中-109,SD,貪污治罪條例第四條第一項第一款,109,109,,,,date,100,1,0,1,0,"DERIVED: actual API call was window 105-115 (returned 19, unsaturated, limit=100, sort=date; result shown inline, fields transcribed by hand without snippet/summary); split by judgment-date year; no separate per-year call",2026-12-16T10:29:12,DERIVED,0,single_phrase
+163,SD-4I1中-110,SD,貪污治罪條例第四條第一項第一款,110,110,,,,date,100,0,0,0,0,"DERIVED: actual API call was window 105-115 (returned 19, unsaturated, limit=100, sort=date; result shown inline, fields transcribed by hand without snippet/summary); split by judgment-date year; no separate per-year call",2026-12-16T10:29:12,DERIVED,0,single_phrase
+164,SD-4I1中-111,SD,貪污治罪條例第四條第一項第一款,111,111,,,,date,100,2,0,2,0,"DERIVED: actual API call was window 105-115 (returned 19, unsaturated, limit=100, sort=date; result shown inline, fields transcribed by hand without snippet/summary); split by judgment-date year; no separate per-year call",2026-12-16T10:29:12,DERIVED,0,single_phrase
+165,SD-4I1中-112,SD,貪污治罪條例第四條第一項第一款,112,112,,,,date,100,1,0,1,0,"DERIVED: actual API call was window 105-115 (returned 19, unsaturated, limit=100, sort=date; result shown inline, fields transcribed by hand without snippet/summary); split by judgment-date year; no separate per-year call",2026-12-16T10:29:12,DERIVED,0,single_phrase
+166,SD-4I1中-113,SD,貪污治罪條例第四條第一項第一款,113,113,,,,date,100,2,0,2,0,"DERIVED: actual API call was window 105-115 (returned 19, unsaturated, limit=100, sort=date; result shown inline, fields transcribed by hand without snippet/summary); split by judgment-date year; no separate per-year call",2026-12-16T10:29:12,DERIVED,0,single_phrase
+167,SD-4I1中-114,SD,貪污治罪條例第四條第一項第一款,114,114,,,,date,100,1,0,1,0,"DERIVED: actual API call was window 105-115 (returned 19, unsaturated, limit=100, sort=date; result shown inline, fields transcribed by hand without snippet/summary); split by judgment-date year; no separate per-year call",2026-12-16T10:29:12,DERIVED,0,single_phrase
+168,SD-4I1中-115,SD,貪污治罪條例第四條第一項第一款,115,115,,,,date,100,0,0,0,0,"DERIVED: actual API call was window 105-115 (returned 19, unsaturated, limit=100, sort=date; result shown inline, fields transcribed by hand without snippet/summary); split by judgment-date year; no separate per-year call",2026-12-16T10:29:12,DERIVED,0,single_phrase
+169,SC-貪五一一-105,SC,貪污治罪條例第五條第一項第一款,105,105,,,,date,100,50,46,4,1,FALLBACK: 工具自動斷詞為「貪污治罪條例 第五條 第一項 第一款」(原詞精確命中0筆) | 飽和者未再切窗,2026-12-16T10:29:23,FALLBACK,42,single_phrase
+170,SC-貪五一一-106,SC,貪污治罪條例第五條第一項第一款,106,106,,,,date,100,0,0,0,0,FALLBACK: 0筆且無自動斷詞重查；106年度異常 | 飽和者未再切窗,2026-12-16T10:29:23,FALLBACK,0,single_phrase
+171,SC-貪五一一-107,SC,貪污治罪條例第五條第一項第一款,107,107,,,,date,100,33,21,12,0,FALLBACK: 工具自動斷詞為「貪污治罪條例 第五條 第一項 第一款」(原詞精確命中0筆) | 飽和者未再切窗,2026-12-16T10:29:23,FALLBACK,21,single_phrase
+172,SC-貪五一一-108,SC,貪污治罪條例第五條第一項第一款,108,108,,,,date,100,50,29,21,1,FALLBACK: 工具自動斷詞為「貪污治罪條例 第五條 第一項 第一款」(原詞精確命中0筆) | 飽和者未再切窗,2026-12-16T10:29:23,FALLBACK,29,single_phrase
+173,SD-6I3中-115,SD,貪污治罪條例第六條第一項第三款,115,115,,,,date,100,50,25,25,1,"actual API call window was 106-115; all 50 returned hits dated 2026 (oldest 2026-03-20) -> saturated within year 115; split by court_level below | FALLBACK: tool echoed tokenized AND query (exact phrase apparently 0 hits); relaxed-match, low precision",2026-12-16T10:29:41,FALLBACK,15,single_phrase
+174,SD-6I3中-115-地院,SD,貪污治罪條例第六條第一項第三款,115,115,,地方法院,,date,100,40,4,36,0,"| FALLBACK: tool echoed tokenized AND query (exact phrase apparently 0 hits); relaxed-match, low precision",2026-12-16T10:29:41,FALLBACK,4,single_phrase
+175,SD-6I3中-115-高院,SD,貪污治罪條例第六條第一項第三款,115,115,,高等法院,,date,100,21,5,16,0,"| FALLBACK: tool echoed tokenized AND query (exact phrase apparently 0 hits); relaxed-match, low precision",2026-12-16T10:29:41,FALLBACK,5,single_phrase
+176,SB2-竊取職務上持有-105-115,SB2,竊取職務上持有,105,115,,,,date,50,6,1,5,0,,2026-12-16T10:29:43,OK,1,single_phrase
+177,SB2-非公用私有器材-105-115,SB2,非公用私有器材,105,115,,,,date,50,9,0,9,0,,2026-12-16T10:29:43,OK,0,single_phrase
+178,SC-貪五一一-109,SC,貪污治罪條例第五條第一項第一款,109,109,,,,date,100,38,27,11,0,FALLBACK: 工具自動斷詞為「貪污治罪條例 第五條 第一項 第一款」(原詞精確命中0筆)；斷詞後結果僅登錄年度層級，飽和者不再細分(GAP-FALLBACK) | 飽和者未再切窗,2026-12-16T10:30:05,FALLBACK,27,single_phrase
+179,SC-貪五一一-110,SC,貪污治罪條例第五條第一項第一款,110,110,,,,date,100,50,35,15,1,FALLBACK: 工具自動斷詞為「貪污治罪條例 第五條 第一項 第一款」(原詞精確命中0筆)；斷詞後結果僅登錄年度層級，飽和者不再細分(GAP-FALLBACK) | 飽和者未再切窗,2026-12-16T10:30:05,FALLBACK,35,single_phrase
+180,SC-貪五一一-111,SC,貪污治罪條例第五條第一項第一款,111,111,,,,date,100,39,33,6,0,FALLBACK: 工具自動斷詞為「貪污治罪條例 第五條 第一項 第一款」(原詞精確命中0筆)；斷詞後結果僅登錄年度層級，飽和者不再細分(GAP-FALLBACK) | 飽和者未再切窗,2026-12-16T10:30:05,FALLBACK,33,single_phrase
+181,SC-貪五一一-112,SC,貪污治罪條例第五條第一項第一款,112,112,,,,date,100,49,37,12,0,FALLBACK: 工具自動斷詞為「貪污治罪條例 第五條 第一項 第一款」(原詞精確命中0筆)；斷詞後結果僅登錄年度層級，飽和者不再細分(GAP-FALLBACK) | 飽和者未再切窗,2026-12-16T10:30:05,FALLBACK,37,single_phrase
+182,SC-貪五一一-113,SC,貪污治罪條例第五條第一項第一款,113,113,,,,date,100,50,38,12,1,FALLBACK: 工具自動斷詞為「貪污治罪條例 第五條 第一項 第一款」(原詞精確命中0筆)；斷詞後結果僅登錄年度層級，飽和者不再細分(GAP-FALLBACK) | 飽和者未再切窗,2026-12-16T10:30:05,FALLBACK,38,single_phrase
+183,SC-貪五一一-114,SC,貪污治罪條例第五條第一項第一款,114,114,,,,date,100,50,33,17,1,FALLBACK: 工具自動斷詞為「貪污治罪條例 第五條 第一項 第一款」(原詞精確命中0筆)；斷詞後結果僅登錄年度層級，飽和者不再細分(GAP-FALLBACK) | 飽和者未再切窗,2026-12-16T10:30:05,FALLBACK,33,single_phrase
+184,SC-貪五一一-115,SC,貪污治罪條例第五條第一項第一款,115,115,,,,date,100,50,27,23,1,FALLBACK: 工具自動斷詞為「貪污治罪條例 第五條 第一項 第一款」(原詞精確命中0筆)；斷詞後結果僅登錄年度層級，飽和者不再細分(GAP-FALLBACK) | 飽和者未再切窗,2026-12-16T10:30:05,FALLBACK,7,single_phrase
+185,SB2-職務上持有非公用貪污-105-115,SB2,職務上持有 非公用 貪污治罪條例,105,115,,,,date,50,50,4,46,1,,2026-12-16T10:30:19,GAP_SATURATED,4,multi_term_sampling
+186,SB2-侵占職務上持有-105-110,SB2,侵占職務上持有,105,110,,,,date,50,50,15,35,1,,2026-12-16T10:30:19,SATURATED_SPLIT,15,single_phrase
+187,SB2-侵占職務上持有-111-115,SB2,侵占職務上持有,111,115,,,,date,50,50,0,50,1,,2026-12-16T10:30:19,SATURATED_SPLIT,0,single_phrase
+188,SB2-職務上持有之非公用私有-105-110,SB2,職務上持有之非公用私有,105,110,,,,date,50,50,0,50,1,,2026-12-16T10:30:19,GAP_SATURATED,0,single_phrase
+189,SB2-職務上持有之非公用私有-111-115,SB2,職務上持有之非公用私有,111,115,,,,date,50,50,0,50,1,,2026-12-16T10:30:19,GAP_SATURATED,0,single_phrase
+190,SB2-侵佔職務上持有-105,SB2,侵佔職務上持有,105,105,,,,date,50,50,47,3,1,server auto-segmented to '侵佔 職務 持有'; literal phrase has 0 hits,2026-12-16T10:30:19,GAP_SATURATED,12,single_phrase
+191,SF-材料-105_115,SF,貪污治罪條例 侵占 材料,105,115,,,,date,100,50,15,35,1,,2026-12-16T10:30:31,GAP_SATURATED,15,multi_term_sampling
+192,SF-器材-105_115,SF,貪污治罪條例 侵占 器材,105,115,,,,date,100,50,1,49,1,,2026-12-16T10:30:31,GAP_SATURATED,1,multi_term_sampling
+193,SF-倉庫-105_115,SF,貪污治罪條例 侵占 倉庫,105,115,,,,date,100,50,12,38,1,,2026-12-16T10:30:31,GAP_SATURATED,12,multi_term_sampling
+194,SE-公款-106-probe-limit1,SE,貪污治罪條例 侵占 公款,106,106,,,,date,1,1,0,1,1,DIAGNOSTIC probe with small limit; not a coverage window,2026-12-16T10:30:37,SATURATED_SPLIT,0,multi_term_sampling
+195,SE-規費-112-probe-limit2,SE,貪污治罪條例 侵占 規費,112,112,,,,date,2,2,1,1,1,DIAGNOSTIC probe with small limit; not a coverage window,2026-12-16T10:30:37,GAP_SATURATED,1,multi_term_sampling
+196,SE-規費-106,SE,貪污治罪條例 侵占 規費,106,106,,,,date,100,0,0,0,0,"0 hits (規費 retried twice, same)",2026-12-16T10:30:37,ZERO,0,multi_term_sampling
+197,SE-保管-106,SE,貪污治罪條例 侵占 保管,106,106,,,,date,100,0,0,0,0,"0 hits (規費 retried twice, same)",2026-12-16T10:30:37,ZERO,0,multi_term_sampling
+198,SA-公有器材貪污-105,SA,公有器材 貪污治罪條例,105,105,,,,date,100,18,9,9,0,inline result transcribed (no snippet/summary stored),2026-12-16T10:30:46,OK,0,multi_term_sampling
+199,SA-公有器材貪污-106,SA,公有器材 貪污治罪條例,106,106,,,,date,100,17,8,9,0,inline result transcribed (no snippet/summary stored),2026-12-16T10:30:46,OK,8,multi_term_sampling
+200,SA-公有器材貪污-105-最高法院,SA,公有器材 貪污治罪條例,105,105,,最高法院,,date,100,1,0,1,0,"ANOMALY: this hit was NOT in the unfiltered year-105 result (18 hits, unsaturated) -> unfiltered results incomplete",2026-12-16T10:30:46,OK,0,multi_term_sampling
+201,SA-侵占公有財物-109-最高法院,SA,侵占公有財物,109,109,,最高法院,,date,100,2,0,2,0,consistency check: matches unfiltered year result,2026-12-16T10:30:46,OK,0,single_phrase
+202,SA-公有器材貪污-105_106-window,SA,公有器材 貪污治罪條例,105,106,,,,date,100,0,0,0,0,ANOMALY: 2-year window returned 0 twice although single years returned 18 and 17,2026-12-16T10:30:46,ZERO,0,multi_term_sampling
+203,SA-公有器材貪污-108_109,SA,公有器材 貪污治罪條例,108,109,,,,date,100,50,13,37,1,WINDOW SATURATED (all 50 in year 109),2026-12-16T10:30:46,SATURATED_SPLIT,13,multi_term_sampling
+204,SA-公有器材貪污-110_111,SA,公有器材 貪污治罪條例,110,111,,,,date,100,50,9,41,1,WINDOW SATURATED,2026-12-16T10:30:46,SATURATED_SPLIT,9,multi_term_sampling
+205,SA-公有器材貪污-112_113,SA,公有器材 貪污治罪條例,112,113,,,,date,100,50,12,38,1,WINDOW SATURATED,2026-12-16T10:30:47,SATURATED_SPLIT,12,multi_term_sampling
+206,SA-公有器材貪污-108,SA,公有器材 貪污治罪條例,108,108,,,,date,100,50,9,41,1,,2026-12-16T10:30:47,SATURATED_SPLIT,9,multi_term_sampling
+207,SA-侵佔公有財物-105_115,SA,侵佔公有財物,105,115,,,,date,100,50,30,20,1,WINDOW SATURATED; server tokenized query as '侵佔 公有 財物' (3-term AND),2026-12-16T10:30:47,SATURATED_SPLIT,0,single_phrase
+208,SD-6I3中-106,SD,貪污治罪條例第六條第一項第三款,106,106,,,,date,100,24,22,2,0,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision",2026-12-16T10:30:47,FALLBACK,22,single_phrase
+209,SD-6I3中-107,SD,貪污治罪條例第六條第一項第三款,107,107,,,,date,100,42,21,21,0,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision",2026-12-16T10:30:47,FALLBACK,21,single_phrase
+210,SD-6I3中-108,SD,貪污治罪條例第六條第一項第三款,108,108,,,,date,100,50,21,29,1,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision",2026-12-16T10:30:47,FALLBACK,21,single_phrase
+211,SD-6I3中-114,SD,貪污治罪條例第六條第一項第三款,114,114,,,,date,100,50,36,14,1,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision; actual API call window was 106-114; all 50 returned hits dated 2025 (oldest 2025-05-13) -> saturated within year 114; split by court_level",2026-12-16T10:30:47,FALLBACK,36,single_phrase
+212,SC-截留公款-105,SC,截留公款,105,105,,,,date,100,18,0,18,0,原詞精確命中；18筆id與SC-擅提公款-105完全相同(法條附錄文字命中),2026-12-16T10:30:49,OK,0,single_phrase
+213,SC-截留公款-106,SC,截留公款,106,106,,,,date,100,0,0,0,0,0筆；106年度異常(該年度凡含§5Ⅰ①法條文字之查詢皆0),2026-12-16T10:30:49,ZERO,0,single_phrase
+214,SC-截留公款-107,SC,截留公款,107,107,,,,date,100,38,0,38,0,,2026-12-16T10:31:03,OK,0,single_phrase
+215,EX-T1a,EX,貪污治罪條例 侵占 公款,106,106,,,,date,100,50,0,50,1,,2026-12-16T10:31:25,SATURATED_SPLIT,0,multi_term_sampling
+216,EX-T2,EX,貪污治罪條例 侵占 公款,106,106,,,,relevance,100,50,16,34,1,,2026-12-16T10:31:25,SATURATED_SPLIT,16,multi_term_sampling
+217,EX-T3a,EX,貪污治罪條例 侵占 公款,106,106,,,,date,50,50,0,50,1,,2026-12-16T10:31:25,SATURATED_SPLIT,0,multi_term_sampling
+218,EX-T3b,EX,貪污治罪條例 侵占 公款,106,106,,,,date,20,20,2,18,1,,2026-12-16T10:31:25,SATURATED_SPLIT,2,multi_term_sampling
+219,SD-6I3中-108-地院,SD,貪污治罪條例第六條第一項第三款,108,108,,地方法院,,date,100,35,11,24,0,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision",2026-12-16T10:31:27,FALLBACK,11,single_phrase
+220,SD-6I3中-108-高院,SD,貪污治罪條例第六條第一項第三款,108,108,,高等法院,,date,100,33,2,31,0,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision",2026-12-16T10:31:27,FALLBACK,2,single_phrase
+221,SD-6I3中-114-地院,SD,貪污治罪條例第六條第一項第三款,114,114,,地方法院,,date,100,50,18,32,1,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision | GAP: still saturated at court_level=地方法院 (50 returned, oldest 2025-01-22); per-court split NOT run because hits are segmented-fallback noise (exact phrase has 0 hits); uncovered: fallback hits at district courts dated 2025-01-01..2025-01-22",2026-12-16T10:31:27,FALLBACK,18,single_phrase
+222,SD-6I3中-114-高院,SD,貪污治罪條例第六條第一項第三款,114,114,,高等法院,,date,100,24,6,18,0,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision",2026-12-16T10:31:27,FALLBACK,6,single_phrase
+223,SB2-侵占職務上持有-105,SB2,侵占職務上持有,105,105,,,,date,50,11,8,3,0,,2026-12-16T10:31:28,OK,3,single_phrase
+224,SB2-侵占職務上持有-107,SB2,侵占職務上持有,107,107,,,,date,50,17,2,15,0,,2026-12-16T10:31:28,OK,2,single_phrase
+225,SB2-侵占職務上持有-106,SB2,侵占職務上持有,106,106,,,,date,50,39,19,20,0,,2026-12-16T10:31:28,OK,19,single_phrase
+226,SB2-侵占職務上持有-108,SB2,侵占職務上持有,108,108,,,,date,50,50,6,44,1,,2026-12-16T10:31:28,SATURATED_SPLIT,6,single_phrase
+227,SB2-侵占職務上持有-109,SB2,侵占職務上持有,109,109,,,,date,50,50,11,39,1,,2026-12-16T10:31:28,SATURATED_SPLIT,11,single_phrase
+228,SB2-侵占職務上持有-110,SB2,侵占職務上持有,110,110,,,,date,50,50,0,50,1,,2026-12-16T10:31:28,SATURATED_SPLIT,0,single_phrase
+229,SB2-侵占職務上持有-111,SB2,侵占職務上持有,111,111,,,,date,50,50,13,37,1,,2026-12-16T10:31:28,SATURATED_SPLIT,13,single_phrase
+230,SB2-侵占職務上持有-112,SB2,侵占職務上持有,112,112,,,,date,50,50,14,36,1,,2026-12-16T10:31:28,SATURATED_SPLIT,14,single_phrase
+231,SB2-侵占職務上持有-113,SB2,侵占職務上持有,113,113,,,,date,50,50,17,33,1,,2026-12-16T10:31:28,SATURATED_SPLIT,17,single_phrase
+232,SB2-侵占職務上持有-114,SB2,侵占職務上持有,114,114,,,,date,50,50,17,33,1,,2026-12-16T10:31:28,SATURATED_SPLIT,17,single_phrase
+233,SB2-侵占職務上持有-115,SB2,侵占職務上持有,115,115,,,,date,50,50,0,50,1,,2026-12-16T10:31:28,SATURATED_SPLIT,0,single_phrase
+234,SA-公有器材貪污-108-地方法院,SA,公有器材 貪污治罪條例,108,108,,地方法院,,date,100,36,4,32,0,,2026-12-16T10:31:28,OK,4,multi_term_sampling
+235,SA-公有器材貪污-109-地方法院,SA,公有器材 貪污治罪條例,109,109,,地方法院,,date,100,38,8,30,0,,2026-12-16T10:31:28,OK,8,multi_term_sampling
+236,SA-公有器材貪污-110-地方法院,SA,公有器材 貪污治罪條例,110,110,,地方法院,,date,100,34,7,27,0,,2026-12-16T10:31:29,OK,7,multi_term_sampling
+237,SA-公有器材貪污-111-地方法院,SA,公有器材 貪污治罪條例,111,111,,地方法院,,date,100,23,2,21,0,,2026-12-16T10:31:29,OK,2,multi_term_sampling
+238,SA-公有器材貪污-112-地方法院,SA,公有器材 貪污治罪條例,112,112,,地方法院,,date,100,29,10,19,0,,2026-12-16T10:31:29,OK,10,multi_term_sampling
+239,SA-公有器材貪污-113-地方法院,SA,公有器材 貪污治罪條例,113,113,,地方法院,,date,100,27,0,27,0,,2026-12-16T10:31:29,OK,0,multi_term_sampling
+240,SA-公有器材貪污-114-地方法院,SA,公有器材 貪污治罪條例,114,114,,地方法院,,date,100,39,7,32,0,,2026-12-16T10:31:29,OK,7,multi_term_sampling
+241,SA-公有器材貪污-115-地方法院,SA,公有器材 貪污治罪條例,115,115,,地方法院,,date,100,30,1,29,0,,2026-12-16T10:31:29,OK,1,multi_term_sampling
+242,SC-截留公款-108,SC,截留公款,108,108,,,,date,100,50,0,50,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:31:40,SATURATED_SPLIT,0,single_phrase
+243,SC-截留公款-109,SC,截留公款,109,109,,,,date,100,50,0,50,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:31:40,SATURATED_SPLIT,0,single_phrase
+244,SC-截留公款-110,SC,截留公款,110,110,,,,date,100,50,0,50,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:31:40,SATURATED_SPLIT,0,single_phrase
+245,SC-截留公款-111,SC,截留公款,111,111,,,,date,100,50,25,25,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:31:40,SATURATED_SPLIT,25,single_phrase
+246,SE-規費-105_115,SE,貪污治罪條例 侵占 規費,105,115,,,,date,100,50,10,40,1,Parent window; split into single-year windows (see SE-<term>-<year>),2026-12-16T10:31:42,SATURATED_SPLIT,0,multi_term_sampling
+247,SE-罰鍰-105_115,SE,貪污治罪條例 侵占 罰鍰,105,115,,,,date,100,50,7,43,1,Parent window; split into single-year windows (see SE-<term>-<year>),2026-12-16T10:31:42,SATURATED_SPLIT,7,multi_term_sampling
+248,SE-保管-105_115,SE,貪污治罪條例 侵占 保管,105,115,,,,date,100,50,3,47,1,Parent window; split into single-year windows (see SE-<term>-<year>),2026-12-16T10:31:42,SATURATED_SPLIT,2,multi_term_sampling
+249,SE-解繳-105_115,SE,貪污治罪條例 侵占 解繳,105,115,,,,date,100,50,1,49,1,Parent window; split into single-year windows (see SE-<term>-<year>),2026-12-16T10:31:42,SATURATED_SPLIT,0,multi_term_sampling
+250,SE-繳庫-105_115,SE,貪污治罪條例 侵占 繳庫,105,115,,,,date,100,50,1,49,1,Parent window; split into single-year windows (see SE-<term>-<year>),2026-12-16T10:31:42,SATURATED_SPLIT,1,multi_term_sampling
+251,SE-零用金-105_115,SE,貪污治罪條例 侵占 零用金,105,115,,,,date,100,0,0,0,0,UNRELIABLE ZERO: engine returns 0 for some windows although neighbouring/narrower windows return 50; not evidence of absence,2026-12-16T10:31:42,ZERO,0,multi_term_sampling
+252,SE-出納-105_115,SE,貪污治罪條例 侵占 出納,105,115,,,,date,100,50,6,44,1,Parent window; split into single-year windows (see SE-<term>-<year>),2026-12-16T10:31:42,SATURATED_SPLIT,6,multi_term_sampling
+253,SE-代收-105_115,SE,貪污治罪條例 侵占 代收,105,115,,,,date,100,50,30,20,1,Parent window; split into single-year windows (see SE-<term>-<year>),2026-12-16T10:31:42,SATURATED_SPLIT,0,multi_term_sampling
+254,SE-保證金-105_115,SE,貪污治罪條例 侵占 保證金,105,115,,,,date,100,50,27,23,1,Parent window; split into single-year windows (see SE-<term>-<year>),2026-12-16T10:31:42,SATURATED_SPLIT,0,multi_term_sampling
+255,SD-6I3中-109,SD,貪污治罪條例第六條第一項第三款,109,109,,,,date,100,38,16,22,0,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision",2026-12-16T10:32:01,FALLBACK,16,single_phrase
+256,SD-6I3中-110,SD,貪污治罪條例第六條第一項第三款,110,110,,,,date,100,50,23,27,1,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision",2026-12-16T10:32:01,FALLBACK,23,single_phrase
+257,SD-6I3中-111,SD,貪污治罪條例第六條第一項第三款,111,111,,,,date,100,34,9,25,0,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision",2026-12-16T10:32:01,FALLBACK,9,single_phrase
+258,SD-6I3中-112,SD,貪污治罪條例第六條第一項第三款,112,112,,,,date,100,35,20,15,0,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision",2026-12-16T10:32:01,FALLBACK,20,single_phrase
+259,SD-6I3中-113,SD,貪污治罪條例第六條第一項第三款,113,113,,,,date,100,50,21,29,1,"FALLBACK: tool echoed query as tokenized AND '貪污治罪條例 第六條 第一項 第三款' (exact phrase apparently 0 hits); hits are relaxed-match, low precision",2026-12-16T10:32:01,FALLBACK,21,single_phrase
+260,SC-截留公款-112,SC,截留公款,112,112,,,,date,100,50,0,50,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:32:02,SATURATED_SPLIT,0,single_phrase
+261,SC-截留公款-113,SC,截留公款,113,113,,,,date,100,50,0,50,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:32:02,SATURATED_SPLIT,0,single_phrase
+262,SC-截留公款-114,SC,截留公款,114,114,,,,date,100,50,1,49,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:32:02,SATURATED_SPLIT,1,single_phrase
+263,SC-截留公款-115,SC,截留公款,115,115,,,,date,100,50,1,49,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:32:02,SATURATED_SPLIT,1,single_phrase
+264,SC-截留公款-109-地院,SC,截留公款,109,109,,地方法院,,date,100,44,15,29,0,,2026-12-16T10:32:25,OK,15,single_phrase
+265,SC-截留公款-109-高院,SC,截留公款,109,109,,高等法院,,date,100,45,13,32,0,,2026-12-16T10:32:25,OK,13,single_phrase
+266,SC-截留公款-110-地院,SC,截留公款,110,110,,地方法院,,date,100,50,13,37,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:32:25,SATURATED_SPLIT,13,single_phrase
+267,SC-截留公款-110-高院,SC,截留公款,110,110,,高等法院,,date,100,46,15,31,0,,2026-12-16T10:32:25,OK,15,single_phrase
+268,EX-T1b,EX,貪污治罪條例 侵占 公款,106,106,,,,date,100,50,0,50,1,,2026-12-16T10:32:33,SATURATED_SPLIT,0,multi_term_sampling
+269,EX-T4a,EX,貪污治罪條例 侵占 公款,106,106,,地方法院,,date,100,50,0,50,1,,2026-12-16T10:32:34,SATURATED_SPLIT,0,multi_term_sampling
+270,EX-T4b,EX,貪污治罪條例 侵占 公款,106,106,,高等法院,,date,100,40,0,40,0,,2026-12-16T10:32:34,OK,0,multi_term_sampling
+271,EX-T4c,EX,貪污治罪條例 侵占 公款,106,106,,最高法院,,date,100,24,0,24,0,,2026-12-16T10:32:34,OK,0,multi_term_sampling
+272,EX-T3c,EX,貪污治罪條例 侵占 公款,106,106,,,,date,30,30,0,30,1,,2026-12-16T10:32:34,SATURATED_SPLIT,0,multi_term_sampling
+273,SE-規費-115,SE,貪污治罪條例 侵占 規費,115,115,,,,date,100,50,0,50,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:32:47,GAP_SATURATED,0,multi_term_sampling
+274,SE-規費-110,SE,貪污治罪條例 侵占 規費,110,110,,,,date,100,50,8,42,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:32:47,GAP_SATURATED,8,multi_term_sampling
+275,SE-規費-107,SE,貪污治罪條例 侵占 規費,107,107,,,,date,100,50,13,37,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:32:47,GAP_SATURATED,13,multi_term_sampling
+276,SE-規費-108,SE,貪污治罪條例 侵占 規費,108,108,,,,date,100,50,8,42,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:32:47,GAP_SATURATED,8,multi_term_sampling
+277,SE-規費-109,SE,貪污治罪條例 侵占 規費,109,109,,,,date,100,50,13,37,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:32:47,GAP_SATURATED,13,multi_term_sampling
+278,SE-規費-111,SE,貪污治罪條例 侵占 規費,111,111,,,,date,100,50,10,40,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:32:48,GAP_SATURATED,10,multi_term_sampling
+279,SE-規費-112,SE,貪污治罪條例 侵占 規費,112,112,,,,date,100,50,15,35,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:32:48,GAP_SATURATED,15,multi_term_sampling
+280,SE-規費-113,SE,貪污治罪條例 侵占 規費,113,113,,,,date,100,50,15,35,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:32:48,GAP_SATURATED,15,multi_term_sampling
+281,SE-規費-114,SE,貪污治罪條例 侵占 規費,114,114,,,,date,100,50,9,41,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:32:48,GAP_SATURATED,9,multi_term_sampling
+282,SE-保管-107,SE,貪污治罪條例 侵占 保管,107,107,,,,date,100,50,46,4,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:32:48,GAP_SATURATED,46,multi_term_sampling
+283,SE-保管-108,SE,貪污治罪條例 侵占 保管,108,108,,,,date,100,50,1,49,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:32:48,GAP_SATURATED,1,multi_term_sampling
+284,SD-6I3中-110-地院,SD,貪污治罪條例第六條第一項第三款,110,110,,地方法院,,date,100,22,1,21,0,"FALLBACK: tool reported segmented_retry (original exact query had 0 hits; auto-retried with jieba-segmented AND '貪污治罪條例 第六條 第一項 第三款'); hits are relaxed-match, low precision",2026-12-16T10:32:51,FALLBACK,1,single_phrase
+285,SD-6I3中-110-高院,SD,貪污治罪條例第六條第一項第三款,110,110,,高等法院,,date,100,27,0,27,0,"FALLBACK: tool reported segmented_retry (original exact query had 0 hits; auto-retried with jieba-segmented AND '貪污治罪條例 第六條 第一項 第三款'); hits are relaxed-match, low precision",2026-12-16T10:32:51,FALLBACK,0,single_phrase
+286,SD-6I3中-113-地院,SD,貪污治罪條例第六條第一項第三款,113,113,,地方法院,,date,100,38,2,36,0,"FALLBACK: tool reported segmented_retry (original exact query had 0 hits; auto-retried with jieba-segmented AND '貪污治罪條例 第六條 第一項 第三款'); hits are relaxed-match, low precision",2026-12-16T10:32:51,FALLBACK,2,single_phrase
+287,SD-6I3中-113-高院,SD,貪污治罪條例第六條第一項第三款,113,113,,高等法院,,date,100,15,1,14,0,"FALLBACK: tool reported segmented_retry (original exact query had 0 hits; auto-retried with jieba-segmented AND '貪污治罪條例 第六條 第一項 第三款'); hits are relaxed-match, low precision; result shown inline, fields transcribed by hand (no snippet/summary)",2026-12-16T10:32:51,FALLBACK,1,single_phrase
+288,SC-截留公款-111-地院,SC,截留公款,111,111,,地方法院,,date,100,50,13,37,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:32:56,SATURATED_SPLIT,13,single_phrase
+289,SC-截留公款-111-高院,SC,截留公款,111,111,,高等法院,,date,100,37,11,26,0,,2026-12-16T10:32:56,OK,11,single_phrase
+290,SC-截留公款-112-地院,SC,截留公款,112,112,,地方法院,,date,100,50,14,36,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:32:56,SATURATED_SPLIT,14,single_phrase
+291,SC-截留公款-112-高院,SC,截留公款,112,112,,高等法院,,date,100,37,16,21,0,,2026-12-16T10:32:56,OK,16,single_phrase
+292,SC-截留公款-113-地院,SC,截留公款,113,113,,地方法院,,date,100,50,8,42,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:33:15,SATURATED_SPLIT,8,single_phrase
+293,SC-截留公款-113-高院,SC,截留公款,113,113,,高等法院,,date,100,29,9,20,0,,2026-12-16T10:33:15,OK,9,single_phrase
+294,SC-截留公款-114-地院,SC,截留公款,114,114,,地方法院,,date,100,50,13,37,1,| 已由審級(及部分outcome)子視窗細分,2026-12-16T10:33:15,SATURATED_SPLIT,13,single_phrase
+295,SC-截留公款-114-高院,SC,截留公款,114,114,,高等法院,,date,100,38,16,22,0,,2026-12-16T10:33:15,OK,16,single_phrase
+296,SC-截留公款-115-地院,SC,截留公款,115,115,,地方法院,,date,100,49,15,34,0,,2026-12-16T10:33:15,OK,15,single_phrase
+297,SC-截留公款-115-高院,SC,截留公款,115,115,,高等法院,,date,100,35,9,26,0,,2026-12-16T10:33:15,OK,9,single_phrase
+298,SA-公有器材貪污-105-高等法院,SA,公有器材 貪污治罪條例,105,105,,高等法院,,date,100,36,17,19,0,,2026-12-16T10:33:18,OK,4,multi_term_sampling
+299,SA-公有器材貪污-106-高等法院,SA,公有器材 貪污治罪條例,106,106,,高等法院,,date,100,21,2,19,0,,2026-12-16T10:33:18,OK,2,multi_term_sampling
+300,SA-公有器材貪污-107-高等法院,SA,公有器材 貪污治罪條例,107,107,,高等法院,,date,100,30,16,14,0,,2026-12-16T10:33:18,OK,16,multi_term_sampling
+301,SA-公有器材貪污-108-高等法院,SA,公有器材 貪污治罪條例,108,108,,高等法院,,date,100,46,7,39,0,,2026-12-16T10:33:18,OK,7,multi_term_sampling
+302,SA-公有器材貪污-109-高等法院,SA,公有器材 貪污治罪條例,109,109,,高等法院,,date,100,27,0,27,0,,2026-12-16T10:33:19,OK,0,multi_term_sampling
+303,SA-公有器材貪污-110-高等法院,SA,公有器材 貪污治罪條例,110,110,,高等法院,,date,100,33,8,25,0,,2026-12-16T10:33:19,OK,8,multi_term_sampling
+304,SA-公有器材貪污-111-高等法院,SA,公有器材 貪污治罪條例,111,111,,高等法院,,date,100,22,0,22,0,,2026-12-16T10:33:19,OK,0,multi_term_sampling
+305,SA-公有器材貪污-114-高等法院,SA,公有器材 貪污治罪條例,114,114,,高等法院,,date,100,30,8,22,0,,2026-12-16T10:33:19,OK,8,multi_term_sampling
+306,SA-公有器材貪污-112-高等法院,SA,公有器材 貪污治罪條例,112,112,,高等法院,,date,100,18,6,12,0,inline result transcribed,2026-12-16T10:33:19,OK,6,multi_term_sampling
+307,SA-公有器材貪污-106-地方法院,SA,公有器材 貪污治罪條例,106,106,,地方法院,,date,100,19,4,15,0,,2026-12-16T10:33:19,OK,4,multi_term_sampling
+308,SA-公有器材貪污-105-地方法院,SA,公有器材 貪污治罪條例,105,105,,地方法院,,date,100,9,0,9,0,inline result transcribed,2026-12-16T10:33:19,OK,0,multi_term_sampling
+309,SA-公有器材貪污-107-地方法院,SA,公有器材 貪污治罪條例,107,107,,地方法院,,date,100,12,0,12,0,inline result transcribed,2026-12-16T10:33:19,OK,0,multi_term_sampling
+310,SA-公有器材貪污-109,SA,公有器材 貪污治罪條例,109,109,,,,date,100,50,0,50,1,from window 108-109 (all 50 hits dated year 109): year saturated -> split by court_level,2026-12-16T10:33:19,SATURATED_SPLIT,0,multi_term_sampling
+311,SA-公有器材貪污-115,SA,公有器材 貪污治罪條例,115,115,,,,date,100,50,0,50,1,from window 105-115 (all 50 hits dated year 115): year saturated -> split by court_level,2026-12-16T10:33:19,SATURATED_SPLIT,0,multi_term_sampling
+312,SA-侵佔公用財物-105_115,SA,侵佔公用財物,105,115,,,,date,100,50,19,31,1,WINDOW SATURATED; server tokenized query as '侵佔 公用 財物' (3-term AND; hits mostly ordinary 侵占 cases),2026-12-16T10:33:19,SATURATED_SPLIT,0,single_phrase
+313,SA-公用器材貪污-105,SA,公用器材 貪污治罪條例,105,105,,,,date,100,13,5,8,0,"DERIVED: actual query window 105-106 returned 25 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:33:19,DERIVED,2,multi_term_sampling
+314,SA-公用器材貪污-106,SA,公用器材 貪污治罪條例,106,106,,,,date,100,12,0,12,0,"DERIVED: actual query window 105-106 returned 25 (<cap, unsaturated); per-year row split by judgment date",2026-12-16T10:33:19,DERIVED,0,multi_term_sampling
+315,SA-公用器材貪污-107,SA,公用器材 貪污治罪條例,107,107,,,,date,100,11,0,11,0,"DERIVED: from saturated window 105-109 (50 newest by date; cutoff fell inside year 105, so this year is fully inside the returned set); not separately queried",2026-12-16T10:33:19,DERIVED,0,multi_term_sampling
+316,SA-公用器材貪污-108,SA,公用器材 貪污治罪條例,108,108,,,,date,100,11,0,11,0,"DERIVED: from saturated window 105-109 (50 newest by date; cutoff fell inside year 105, so this year is fully inside the returned set); not separately queried",2026-12-16T10:33:19,DERIVED,0,multi_term_sampling
+317,SA-公用器材貪污-109,SA,公用器材 貪污治罪條例,109,109,,,,date,100,10,0,10,0,"DERIVED: from saturated window 105-109 (50 newest by date; cutoff fell inside year 105, so this year is fully inside the returned set); not separately queried",2026-12-16T10:33:19,DERIVED,0,multi_term_sampling
+318,SD-6I3中-114-最高,SD,貪污治罪條例第六條第一項第三款,114,114,,最高法院,,date,100,1,0,1,0,"FALLBACK: tool reported segmented_retry (original exact query had 0 hits; auto-retried with jieba-segmented AND); hits are relaxed-match, low precision; inline result transcribed by hand (no snippet/summary)",2026-12-16T10:33:25,FALLBACK,0,single_phrase
+319,SD-6I3中-110-最高,SD,貪污治罪條例第六條第一項第三款,110,110,,最高法院,,date,100,2,0,2,0,"FALLBACK: tool reported segmented_retry (original exact query had 0 hits; auto-retried with jieba-segmented AND); hits are relaxed-match, low precision; inline result transcribed by hand (no snippet/summary)",2026-12-16T10:33:25,FALLBACK,0,single_phrase
+320,SD-6I3中-108-最高,SD,貪污治罪條例第六條第一項第三款,108,108,,最高法院,,date,100,0,0,0,0,tool returned count=0 (no segmented fallback shown at this level),2026-12-16T10:33:25,ZERO,0,single_phrase
+321,SD-6I3中-113-最高,SD,貪污治罪條例第六條第一項第三款,113,113,,最高法院,,date,100,0,0,0,0,tool returned count=0 (no segmented fallback shown at this level),2026-12-16T10:33:25,ZERO,0,single_phrase
+322,SD-6I3中-115-最高,SD,貪污治罪條例第六條第一項第三款,115,115,,最高法院,,date,100,0,0,0,0,tool returned count=0 (no segmented fallback shown at this level),2026-12-16T10:33:25,ZERO,0,single_phrase
+323,SA-侵佔公有財物-105,SA,侵佔公有財物,105,105,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公有 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+324,SA-侵佔公用財物-105,SA,侵佔公用財物,105,105,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公用 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+325,SA-侵佔公有財物-106,SA,侵佔公有財物,106,106,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公有 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+326,SA-侵佔公用財物-106,SA,侵佔公用財物,106,106,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公用 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+327,SA-侵佔公有財物-107,SA,侵佔公有財物,107,107,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公有 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+328,SA-侵佔公用財物-107,SA,侵佔公用財物,107,107,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公用 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+329,SA-侵佔公有財物-108,SA,侵佔公有財物,108,108,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公有 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+330,SA-侵佔公用財物-108,SA,侵佔公用財物,108,108,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公用 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+331,SA-侵佔公有財物-109,SA,侵佔公有財物,109,109,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公有 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+332,SA-侵佔公用財物-109,SA,侵佔公用財物,109,109,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公用 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+333,SA-侵佔公有財物-110,SA,侵佔公有財物,110,110,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公有 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+334,SA-侵佔公用財物-110,SA,侵佔公用財物,110,110,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公用 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+335,SA-侵佔公有財物-111,SA,侵佔公有財物,111,111,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公有 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+336,SA-侵佔公用財物-111,SA,侵佔公用財物,111,111,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公用 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+337,SA-侵佔公有財物-112,SA,侵佔公有財物,112,112,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公有 財物),2026-12-16T10:33:28,FAILED,0,single_phrase
+338,SA-侵佔公用財物-112,SA,侵佔公用財物,112,112,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公用 財物),2026-12-16T10:33:29,FAILED,0,single_phrase
+339,SA-侵佔公有財物-113,SA,侵佔公有財物,113,113,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公有 財物),2026-12-16T10:33:29,FAILED,0,single_phrase
+340,SA-侵佔公用財物-113,SA,侵佔公用財物,113,113,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公用 財物),2026-12-16T10:33:29,FAILED,0,single_phrase
+341,SA-侵佔公有財物-114,SA,侵佔公有財物,114,114,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公有 財物),2026-12-16T10:33:29,FAILED,0,single_phrase
+342,SA-侵佔公用財物-114,SA,侵佔公用財物,114,114,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公用 財物),2026-12-16T10:33:29,FAILED,0,single_phrase
+343,SC-截留公款-108-地院-有罪,SC,截留公款,108,108,,地方法院,有罪,date,100,43,8,35,0,,2026-12-16T10:33:29,OK,8,single_phrase
+344,SA-侵佔公有財物-115,SA,侵佔公有財物,115,115,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公有 財物),2026-12-16T10:33:29,FAILED,0,single_phrase
+345,SC-截留公款-110-地院-有罪,SC,截留公款,110,110,,地方法院,有罪,date,100,48,13,35,0,,2026-12-16T10:33:29,OK,13,single_phrase
+346,SA-侵佔公用財物-115,SA,侵佔公用財物,115,115,,,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment (window 105-115 saturated; server tokenizes as 侵佔 公用 財物),2026-12-16T10:33:29,FAILED,0,single_phrase
+347,SA-公有器材貪污-113-高等法院,SA,公有器材 貪污治罪條例,113,113,,高等法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+348,SA-公有器材貪污-115-高等法院,SA,公有器材 貪污治罪條例,115,115,,高等法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+349,SA-公有器材貪污-106-最高法院,SA,公有器材 貪污治罪條例,106,106,,最高法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+350,SA-公有器材貪污-107-最高法院,SA,公有器材 貪污治罪條例,107,107,,最高法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+351,SA-公有器材貪污-108-最高法院,SA,公有器材 貪污治罪條例,108,108,,最高法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+352,SA-公有器材貪污-109-最高法院,SA,公有器材 貪污治罪條例,109,109,,最高法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+353,SA-公有器材貪污-110-最高法院,SA,公有器材 貪污治罪條例,110,110,,最高法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+354,SA-公有器材貪污-111-最高法院,SA,公有器材 貪污治罪條例,111,111,,最高法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+355,SA-公有器材貪污-112-最高法院,SA,公有器材 貪污治罪條例,112,112,,最高法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+356,SA-公有器材貪污-113-最高法院,SA,公有器材 貪污治罪條例,113,113,,最高法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+357,SA-公有器材貪污-114-最高法院,SA,公有器材 貪污治罪條例,114,114,,最高法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+358,SA-公有器材貪污-115-最高法院,SA,公有器材 貪污治罪條例,115,115,,最高法院,,date,100,0,0,0,0,FAILED: not executed - agent context budget exhausted by oversized inline results; needs re-assignment,2026-12-16T10:33:29,FAILED,0,multi_term_sampling
+359,SE-保管-109,SE,貪污治罪條例 侵占 保管,109,109,,,,date,100,50,1,49,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:33,GAP_SATURATED,1,multi_term_sampling
+360,SE-保管-110,SE,貪污治罪條例 侵占 保管,110,110,,,,date,100,50,1,49,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:33,GAP_SATURATED,1,multi_term_sampling
+361,SE-保管-111,SE,貪污治罪條例 侵占 保管,111,111,,,,date,100,50,3,47,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:33,GAP_SATURATED,3,multi_term_sampling
+362,SE-保管-112,SE,貪污治罪條例 侵占 保管,112,112,,,,date,100,50,7,43,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:33,GAP_SATURATED,7,multi_term_sampling
+363,SE-保管-113,SE,貪污治罪條例 侵占 保管,113,113,,,,date,100,50,2,48,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,2,multi_term_sampling
+364,SE-保管-114,SE,貪污治罪條例 侵占 保管,114,114,,,,date,100,50,2,48,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,2,multi_term_sampling
+365,SE-保管-115,SE,貪污治罪條例 侵占 保管,115,115,,,,date,100,50,0,50,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,0,multi_term_sampling
+366,SE-解繳-107,SE,貪污治罪條例 侵占 解繳,107,107,,,,date,100,50,6,44,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,6,multi_term_sampling
+367,SE-解繳-108,SE,貪污治罪條例 侵占 解繳,108,108,,,,date,100,50,0,50,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,0,multi_term_sampling
+368,SE-解繳-109,SE,貪污治罪條例 侵占 解繳,109,109,,,,date,100,50,1,49,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,1,multi_term_sampling
+369,SE-解繳-110,SE,貪污治罪條例 侵占 解繳,110,110,,,,date,100,50,3,47,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,3,multi_term_sampling
+370,SE-解繳-111,SE,貪污治罪條例 侵占 解繳,111,111,,,,date,100,50,2,48,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,2,multi_term_sampling
+371,SE-解繳-112,SE,貪污治罪條例 侵占 解繳,112,112,,,,date,100,50,1,49,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,1,multi_term_sampling
+372,SE-解繳-113,SE,貪污治罪條例 侵占 解繳,113,113,,,,date,100,50,6,44,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,6,multi_term_sampling
+373,SE-解繳-114,SE,貪污治罪條例 侵占 解繳,114,114,,,,date,100,50,2,48,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,2,multi_term_sampling
+374,SE-解繳-115,SE,貪污治罪條例 侵占 解繳,115,115,,,,date,100,50,0,50,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:33:34,GAP_SATURATED,0,multi_term_sampling
+375,SC-截留公款-111-地院-有罪,SC,截留公款,111,111,,地方法院,有罪,date,100,43,6,37,0,,2026-12-16T10:33:40,OK,6,single_phrase
+376,SC-截留公款-112-地院-有罪,SC,截留公款,112,112,,地方法院,有罪,date,100,46,3,43,0,,2026-12-16T10:33:40,OK,3,single_phrase
+377,SC-截留公款-113-地院-有罪,SC,截留公款,113,113,,地方法院,有罪,date,100,50,5,45,1,| GAP: still saturated(上限50)；殘餘缺口=地院有罪超過50筆之較早部分,2026-12-16T10:33:40,GAP_SATURATED,5,single_phrase
+378,SC-截留公款-114-地院-有罪,SC,截留公款,114,114,,地方法院,有罪,date,100,50,6,44,1,| GAP: still saturated(上限50)；殘餘缺口=地院有罪超過50筆之較早部分,2026-12-16T10:33:40,GAP_SATURATED,6,single_phrase
+379,SC-截留公款-113-地院-其他結果,SC,截留公款,113,113,,地方法院,部分有罪部分無罪、無罪、免訴或不受理、上訴駁回、撤銷改判,date,100,6,0,6,0,五種outcome以「、」合併一次查詢；inline結果,2026-12-16T10:34:00,OK,0,single_phrase
+380,EX-T6a,EX,貪污治罪條例 侵占 公款,106,106,,,有罪,date,100,50,10,40,1,,2026-12-16T10:34:16,SATURATED_SPLIT,10,multi_term_sampling
+381,EX-T7a,EX,侵占公有財物,106,106,,,,date,100,25,0,25,0,,2026-12-16T10:34:16,OK,0,single_phrase
+382,SC-擅自提領公款貪-105,SC,擅自提領 公款 貪污治罪條例,105,105,,,,date,100,0,0,0,0,,2026-12-16T10:34:36,ZERO,0,multi_term_sampling
+383,SC-截留應繳公款-105,SC,截留 應繳 公款,105,105,,,,date,100,19,1,18,0,"inline；19筆=SC-截留公款-105之18筆+TPHM,104,上易,2384(侵占等)；比對似非嚴格AND",2026-12-16T10:34:36,OK,0,multi_term_sampling
+384,SE-代收-107,SE,貪污治罪條例 侵占 代收,107,107,,,,date,100,50,31,19,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:52,GAP_SATURATED,31,multi_term_sampling
+385,SE-代收-108,SE,貪污治罪條例 侵占 代收,108,108,,,,date,100,50,33,17,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:52,GAP_SATURATED,33,multi_term_sampling
+386,SE-代收-109,SE,貪污治罪條例 侵占 代收,109,109,,,,date,100,50,32,18,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:52,GAP_SATURATED,32,multi_term_sampling
+387,SE-代收-110,SE,貪污治罪條例 侵占 代收,110,110,,,,date,100,50,29,21,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:52,GAP_SATURATED,29,multi_term_sampling
+388,SE-代收-111,SE,貪污治罪條例 侵占 代收,111,111,,,,date,100,50,35,15,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:52,GAP_SATURATED,35,multi_term_sampling
+389,SE-代收-112,SE,貪污治罪條例 侵占 代收,112,112,,,,date,100,50,37,13,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:52,GAP_SATURATED,37,multi_term_sampling
+390,SE-代收-113,SE,貪污治罪條例 侵占 代收,113,113,,,,date,100,50,36,14,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:52,GAP_SATURATED,36,multi_term_sampling
+391,SE-代收-114,SE,貪污治罪條例 侵占 代收,114,114,,,,date,100,50,34,16,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:52,GAP_SATURATED,34,multi_term_sampling
+392,SE-代收-115,SE,貪污治罪條例 侵占 代收,115,115,,,,date,100,50,0,50,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:52,GAP_SATURATED,0,multi_term_sampling
+393,SE-保證金-107,SE,貪污治罪條例 侵占 保證金,107,107,,,,date,100,50,33,17,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:52,GAP_SATURATED,33,multi_term_sampling
+394,SE-保證金-108,SE,貪污治罪條例 侵占 保證金,108,108,,,,date,100,50,19,31,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:53,GAP_SATURATED,19,multi_term_sampling
+395,SE-保證金-109,SE,貪污治罪條例 侵占 保證金,109,109,,,,date,100,50,31,19,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:53,GAP_SATURATED,31,multi_term_sampling
+396,SE-保證金-110,SE,貪污治罪條例 侵占 保證金,110,110,,,,date,100,50,21,29,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:53,GAP_SATURATED,21,multi_term_sampling
+397,SE-保證金-111,SE,貪污治罪條例 侵占 保證金,111,111,,,,date,100,50,22,28,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:53,GAP_SATURATED,22,multi_term_sampling
+398,SE-保證金-112,SE,貪污治罪條例 侵占 保證金,112,112,,,,date,100,50,28,22,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:53,GAP_SATURATED,28,multi_term_sampling
+399,SE-保證金-113,SE,貪污治罪條例 侵占 保證金,113,113,,,,date,100,50,29,21,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:53,GAP_SATURATED,29,multi_term_sampling
+400,SE-保證金-114,SE,貪污治罪條例 侵占 保證金,114,114,,,,date,100,50,23,27,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:53,GAP_SATURATED,23,multi_term_sampling
+401,SE-保證金-115,SE,貪污治罪條例 侵占 保證金,115,115,,,,date,100,50,0,50,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:34:53,GAP_SATURATED,0,multi_term_sampling
+402,SC-擅自提領公款貪-106,SC,擅自提領 公款 貪污治罪條例,106,106,,,,date,100,0,0,0,0,0筆；106年度異常,2026-12-16T10:34:56,ZERO,0,multi_term_sampling
+403,SC-擅自提領公款貪-107,SC,擅自提領 公款 貪污治罪條例,107,107,,,,date,100,50,6,44,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:34:56,GAP_SATURATED,6,multi_term_sampling
+404,SC-擅自提領公款貪-108,SC,擅自提領 公款 貪污治罪條例,108,108,,,,date,100,50,4,46,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:34:57,GAP_SATURATED,4,multi_term_sampling
+405,EX-T7b,EX,侵占公有財物,106,106,,地方法院,,date,100,5,0,5,0,,2026-12-16T10:35:26,OK,0,single_phrase
+406,SC-擅自提領公款貪-109,SC,擅自提領 公款 貪污治罪條例,109,109,,,,date,100,50,7,43,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:35:27,GAP_SATURATED,7,multi_term_sampling
+407,SC-擅自提領公款貪-110,SC,擅自提領 公款 貪污治罪條例,110,110,,,,date,100,50,3,47,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:35:27,GAP_SATURATED,3,multi_term_sampling
+408,SC-擅自提領公款貪-111,SC,擅自提領 公款 貪污治罪條例,111,111,,,,date,100,50,8,42,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:35:27,GAP_SATURATED,8,multi_term_sampling
+409,SC-擅自提領公款貪-112,SC,擅自提領 公款 貪污治罪條例,112,112,,,,date,100,50,5,45,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:35:27,GAP_SATURATED,5,multi_term_sampling
+410,SC-擅自提領公款貪-113,SC,擅自提領 公款 貪污治罪條例,113,113,,,,date,100,50,4,46,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:35:27,GAP_SATURATED,4,multi_term_sampling
+411,SC-擅自提領公款貪-114,SC,擅自提領 公款 貪污治罪條例,114,114,,,,date,100,50,5,45,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:35:27,GAP_SATURATED,5,multi_term_sampling
+412,SC-擅自提領公款貪-115,SC,擅自提領 公款 貪污治罪條例,115,115,,,,date,100,50,6,44,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:35:27,GAP_SATURATED,4,multi_term_sampling
+413,SE-罰鍰-107,SE,貪污治罪條例 侵占 罰鍰,107,107,,,,date,100,50,24,26,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:35:39,GAP_SATURATED,24,multi_term_sampling
+414,SE-罰鍰-108,SE,貪污治罪條例 侵占 罰鍰,108,108,,,,date,100,50,17,33,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:35:39,GAP_SATURATED,17,multi_term_sampling
+415,SE-罰鍰-109,SE,貪污治罪條例 侵占 罰鍰,109,109,,,,date,100,50,19,31,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:35:39,GAP_SATURATED,19,multi_term_sampling
+416,SE-罰鍰-110,SE,貪污治罪條例 侵占 罰鍰,110,110,,,,date,100,50,14,36,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:35:39,GAP_SATURATED,14,multi_term_sampling
+417,SE-罰鍰-111,SE,貪污治罪條例 侵占 罰鍰,111,111,,,,date,100,50,19,31,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:35:39,GAP_SATURATED,19,multi_term_sampling
+418,SE-罰鍰-112,SE,貪污治罪條例 侵占 罰鍰,112,112,,,,date,100,50,22,28,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:35:39,GAP_SATURATED,22,multi_term_sampling
+419,SE-罰鍰-113,SE,貪污治罪條例 侵占 罰鍰,113,113,,,,date,100,50,23,27,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:35:39,GAP_SATURATED,23,multi_term_sampling
+420,SE-罰鍰-114,SE,貪污治罪條例 侵占 罰鍰,114,114,,,,date,100,50,14,36,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:35:39,GAP_SATURATED,14,multi_term_sampling
+421,SE-罰鍰-115,SE,貪污治罪條例 侵占 罰鍰,115,115,,,,date,100,50,23,27,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:35:39,GAP_SATURATED,0,multi_term_sampling
+422,SE-出納-110,SE,貪污治罪條例 侵占 出納,110,110,,,,date,100,50,13,37,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:35:39,GAP_SATURATED,13,multi_term_sampling
+423,SC-擅自提領公款貪-107-地院,SC,擅自提領 公款 貪污治罪條例,107,107,,地方法院,,date,100,26,0,26,0,,2026-12-16T10:35:46,OK,0,multi_term_sampling
+424,SC-擅自提領公款貪-107-高院,SC,擅自提領 公款 貪污治罪條例,107,107,,高等法院,,date,100,50,20,30,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:35:46,GAP_SATURATED,20,multi_term_sampling
+425,EX-T8,EX,貪污治罪條例 侵占 公款 繳庫,106,106,,,,date,100,16,0,16,0,,2026-12-16T10:35:48,OK,0,multi_term_sampling
+426,SC-擅自提領公款貪-108-地院,SC,擅自提領 公款 貪污治罪條例,108,108,,地方法院,,date,100,50,0,50,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:36:06,GAP_SATURATED,0,multi_term_sampling
+427,SC-擅自提領公款貪-108-高院,SC,擅自提領 公款 貪污治罪條例,108,108,,高等法院,,date,100,50,2,48,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:36:06,GAP_SATURATED,2,multi_term_sampling
+428,SC-擅自提領公款貪-109-地院,SC,擅自提領 公款 貪污治罪條例,109,109,,地方法院,,date,100,50,1,49,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:36:06,GAP_SATURATED,1,multi_term_sampling
+429,SC-擅自提領公款貪-109-高院,SC,擅自提領 公款 貪污治罪條例,109,109,,高等法院,,date,100,46,1,45,0,,2026-12-16T10:36:06,OK,1,multi_term_sampling
+430,SC-擅自提領公款貪-110-地院,SC,擅自提領 公款 貪污治罪條例,110,110,,地方法院,,date,100,50,1,49,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:36:06,GAP_SATURATED,1,multi_term_sampling
+431,SC-擅自提領公款貪-110-高院,SC,擅自提領 公款 貪污治罪條例,110,110,,高等法院,,date,100,50,2,48,1,"| GAP: still saturated(上限50)；未做法院別細分(新增率極低,多為SC-截留公款集合之重複)",2026-12-16T10:36:06,GAP_SATURATED,2,multi_term_sampling
+432,SE-繳庫-107,SE,貪污治罪條例 侵占 繳庫,107,107,,,,date,100,50,2,48,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,2,multi_term_sampling
+433,SE-繳庫-108,SE,貪污治罪條例 侵占 繳庫,108,108,,,,date,100,50,1,49,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,1,multi_term_sampling
+434,SE-繳庫-109,SE,貪污治罪條例 侵占 繳庫,109,109,,,,date,100,50,1,49,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,1,multi_term_sampling
+435,SE-繳庫-110,SE,貪污治罪條例 侵占 繳庫,110,110,,,,date,100,50,0,50,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,0,multi_term_sampling
+436,SE-繳庫-111,SE,貪污治罪條例 侵占 繳庫,111,111,,,,date,100,50,1,49,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,1,multi_term_sampling
+437,SE-繳庫-112,SE,貪污治罪條例 侵占 繳庫,112,112,,,,date,100,50,0,50,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,0,multi_term_sampling
+438,SE-繳庫-113,SE,貪污治罪條例 侵占 繳庫,113,113,,,,date,100,50,0,50,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,0,multi_term_sampling
+439,SE-繳庫-114,SE,貪污治罪條例 侵占 繳庫,114,114,,,,date,100,50,0,50,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,0,multi_term_sampling
+440,SE-繳庫-115,SE,貪污治罪條例 侵占 繳庫,115,115,,,,date,100,50,0,50,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,0,multi_term_sampling
+441,SE-出納-107,SE,貪污治罪條例 侵占 出納,107,107,,,,date,100,50,14,36,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,14,multi_term_sampling
+442,SE-出納-108,SE,貪污治罪條例 侵占 出納,108,108,,,,date,100,50,9,41,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,9,multi_term_sampling
+443,SE-出納-109,SE,貪污治罪條例 侵占 出納,109,109,,,,date,100,50,13,37,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,13,multi_term_sampling
+444,SE-出納-111,SE,貪污治罪條例 侵占 出納,111,111,,,,date,100,50,14,36,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,14,multi_term_sampling
+445,SE-出納-112,SE,貪污治罪條例 侵占 出納,112,112,,,,date,100,50,18,32,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,18,multi_term_sampling
+446,SE-出納-113,SE,貪污治罪條例 侵占 出納,113,113,,,,date,100,50,11,39,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,11,multi_term_sampling
+447,SE-出納-114,SE,貪污治罪條例 侵占 出納,114,114,,,,date,100,50,15,35,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:29,GAP_SATURATED,15,multi_term_sampling
+448,SE-出納-115,SE,貪污治罪條例 侵占 出納,115,115,,,,date,100,50,12,38,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:36:30,GAP_SATURATED,0,multi_term_sampling
+449,SC-截留應繳公款-106,SC,截留 應繳 公款,106,106,,,,date,100,0,0,0,0,0筆；106年度異常,2026-12-16T10:36:38,ZERO,0,multi_term_sampling
+450,SC-截留應繳公款-107,SC,截留 應繳 公款,107,107,,,,date,100,38,0,38,0,,2026-12-16T10:36:38,OK,0,multi_term_sampling
+451,SC-截留應繳公款-108,SC,截留 應繳 公款,108,108,,,,date,100,50,1,49,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:36:38,GAP_SATURATED,1,multi_term_sampling
+452,SC-截留應繳公款-109,SC,截留 應繳 公款,109,109,,,,date,100,50,1,49,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:36:38,GAP_SATURATED,1,multi_term_sampling
+453,SC-截留應繳公款-110,SC,截留 應繳 公款,110,110,,,,date,100,50,2,48,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:36:39,GAP_SATURATED,2,multi_term_sampling
+454,SC-截留應繳公款-111,SC,截留 應繳 公款,111,111,,,,date,100,50,3,47,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:36:39,GAP_SATURATED,3,multi_term_sampling
+455,SC-截留應繳公款-112,SC,截留 應繳 公款,112,112,,,,date,100,50,1,49,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:36:39,GAP_SATURATED,1,multi_term_sampling
+456,SC-截留應繳公款-113,SC,截留 應繳 公款,113,113,,,,date,100,50,2,48,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:36:39,GAP_SATURATED,2,multi_term_sampling
+457,SC-截留應繳公款-114,SC,截留 應繳 公款,114,114,,,,date,100,50,1,49,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:36:39,GAP_SATURATED,1,multi_term_sampling
+458,SC-截留應繳公款-115,SC,截留 應繳 公款,115,115,,,,date,100,50,2,48,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:36:39,GAP_SATURATED,1,multi_term_sampling
+459,SC-擅提或截留公款-106,SC,擅提或截留公款,106,106,,,,date,100,0,0,0,0,0筆；106年度異常,2026-12-16T10:37:18,ZERO,0,single_phrase
+460,SC-擅提或截留公款-108,SC,擅提或截留公款,108,108,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:18,GAP_SATURATED,0,single_phrase
+461,SC-擅提或截留公款-109,SC,擅提或截留公款,109,109,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:18,GAP_SATURATED,0,single_phrase
+462,SC-擅提或截留公款-110,SC,擅提或截留公款,110,110,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:18,GAP_SATURATED,0,single_phrase
+463,SC-擅提或截留公款-111,SC,擅提或截留公款,111,111,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:18,GAP_SATURATED,0,single_phrase
+464,SC-擅提或截留公款-112,SC,擅提或截留公款,112,112,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:18,GAP_SATURATED,0,single_phrase
+465,SC-擅提或截留公款-113,SC,擅提或截留公款,113,113,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:18,GAP_SATURATED,0,single_phrase
+466,SC-擅提或截留公款-114,SC,擅提或截留公款,114,114,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:18,GAP_SATURATED,0,single_phrase
+467,SC-擅提或截留公款-115,SC,擅提或截留公款,115,115,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:19,GAP_SATURATED,0,single_phrase
+468,SH-侵占公款-105-115,SH,侵占公款,105,115,,,,date,100,50,38,12,1,,2026-12-16T10:37:20,SATURATED_SPLIT,29,single_phrase
+469,SH-侵吞公款-105-115,SH,侵吞公款,105,115,,,,date,100,43,31,12,0,,2026-12-16T10:37:20,OK,28,single_phrase
+470,SH-侵占規費-105-115,SH,侵占規費,105,115,,,,date,100,4,0,4,0,,2026-12-16T10:37:20,OK,0,single_phrase
+471,SH-侵占罰鍰-105-115,SH,侵占罰鍰,105,115,,,,date,100,1,0,1,0,,2026-12-16T10:37:20,OK,0,single_phrase
+472,SG-侵占職務上持有-108-地院,SG,侵占職務上持有,108,108,,地方法院,,date,100,26,1,25,0,,2026-12-16T10:37:20,OK,1,single_phrase
+473,SG-侵占職務上持有-108-高院,SG,侵占職務上持有,108,108,,高等法院,,date,100,29,2,27,0,,2026-12-16T10:37:20,OK,2,single_phrase
+474,SE-罰鍰-106,SE,貪污治罪條例 侵占 罰鍰,106,106,,,,date,100,50,22,28,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:37:29,GAP_SATURATED,22,multi_term_sampling
+475,SE-零用金-106,SE,貪污治罪條例 侵占 零用金,106,106,,,,date,100,50,17,33,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:37:29,GAP_SATURATED,17,multi_term_sampling
+476,SE-零用金-107,SE,貪污治罪條例 侵占 零用金,107,107,,,,date,100,50,20,30,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:37:29,GAP_SATURATED,20,multi_term_sampling
+477,SE-零用金-108,SE,貪污治罪條例 侵占 零用金,108,108,,,,date,100,50,12,38,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:37:29,GAP_SATURATED,12,multi_term_sampling
+478,SE-零用金-109,SE,貪污治罪條例 侵占 零用金,109,109,,,,date,100,50,11,39,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:37:29,GAP_SATURATED,11,multi_term_sampling
+479,SE-零用金-110,SE,貪污治罪條例 侵占 零用金,110,110,,,,date,100,50,15,35,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:37:29,GAP_SATURATED,15,multi_term_sampling
+480,SE-零用金-111,SE,貪污治罪條例 侵占 零用金,111,111,,,,date,100,50,15,35,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:37:29,GAP_SATURATED,15,multi_term_sampling
+481,SE-零用金-112,SE,貪污治罪條例 侵占 零用金,112,112,,,,date,100,50,19,31,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:37:29,GAP_SATURATED,19,multi_term_sampling
+482,SE-零用金-113,SE,貪污治罪條例 侵占 零用金,113,113,,,,date,100,50,9,41,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:37:29,GAP_SATURATED,9,multi_term_sampling
+483,SE-零用金-114,SE,貪污治罪條例 侵占 零用金,114,114,,,,date,100,50,18,32,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:37:29,GAP_SATURATED,18,multi_term_sampling
+484,SE-零用金-115,SE,貪污治罪條例 侵占 零用金,115,115,,,,date,100,50,13,37,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:37:29,GAP_SATURATED,0,multi_term_sampling
+485,SE-解繳-106,SE,貪污治罪條例 侵占 解繳,106,106,,,,date,100,0,0,0,0,0 hits on 2 attempts; UNRELIABLE ZERO (same engine returned 0 for 零用金 105-115 but 50 for 零用金 single years),2026-12-16T10:37:29,ZERO,0,multi_term_sampling
+486,SE-規費-106-retry3,SE,貪污治罪條例 侵占 規費,106,106,,,,date,100,0,0,0,0,3rd attempt still 0; UNRELIABLE ZERO,2026-12-16T10:37:29,ZERO,0,multi_term_sampling
+487,SE-零用金-105_115-retry,SE,貪污治罪條例 侵占 零用金,105,115,,,,date,100,0,0,0,0,2nd attempt still 0 although single-year windows return 50; UNRELIABLE ZERO,2026-12-16T10:37:29,ZERO,0,multi_term_sampling
+488,SC-擅提或截留公款-107,SC,擅提或截留公款,107,107,,,,date,100,38,0,38,0,,2026-12-16T10:37:43,OK,0,single_phrase
+489,SC-違背法令收募稅捐-106,SC,違背法令收募稅捐,106,106,,,,date,100,0,0,0,0,0筆；106年度異常,2026-12-16T10:37:43,ZERO,0,single_phrase
+490,SC-違背法令收募稅捐-107,SC,違背法令收募稅捐,107,107,,,,date,100,38,0,38,0,,2026-12-16T10:37:43,OK,0,single_phrase
+491,SC-違背法令收募稅捐-108,SC,違背法令收募稅捐,108,108,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:43,GAP_SATURATED,0,single_phrase
+492,SC-違背法令收募稅捐-109,SC,違背法令收募稅捐,109,109,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:43,GAP_SATURATED,0,single_phrase
+493,SC-違背法令收募稅捐-110,SC,違背法令收募稅捐,110,110,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:43,GAP_SATURATED,0,single_phrase
+494,SC-違背法令收募稅捐-111,SC,違背法令收募稅捐,111,111,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:43,GAP_SATURATED,0,single_phrase
+495,SC-違背法令收募稅捐-112,SC,違背法令收募稅捐,112,112,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:43,GAP_SATURATED,0,single_phrase
+496,SC-違背法令收募稅捐-113,SC,違背法令收募稅捐,113,113,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:43,GAP_SATURATED,0,single_phrase
+497,SC-違背法令收募稅捐-114,SC,違背法令收募稅捐,114,114,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:43,GAP_SATURATED,0,single_phrase
+498,SC-違背法令收募稅捐-115,SC,違背法令收募稅捐,115,115,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:37:43,GAP_SATURATED,0,single_phrase
+499,SH-侵占公款-105-110,SH,侵占公款,105,110,,,,date,100,50,31,19,1,,2026-12-16T10:37:44,SATURATED_SPLIT,31,single_phrase
+500,SH-侵占公款-111-115,SH,侵占公款,111,115,,,,date,100,50,0,50,1,,2026-12-16T10:37:44,SATURATED_SPLIT,0,single_phrase
+501,SH-侵占保證金-105-115,SH,侵占保證金,105,115,,,,date,100,5,4,1,0,,2026-12-16T10:37:44,OK,4,single_phrase
+502,SH-侵占扣押物-105-115,SH,侵占扣押物,105,115,,,,date,100,0,0,0,0,"FALLBACK: 原詞0筆; segmented_retry(侵占 扣押物)回50筆雜訊(多為115年11-12月侵占遺失物), 為節省工作空間未逐筆登錄",2026-12-16T10:37:50,FALLBACK,0,single_phrase
+503,SG-侵占職務上持有-108-最高,SG,侵占職務上持有,108,108,,最高法院,,date,100,5,0,5,0,,2026-12-16T10:37:59,OK,0,single_phrase
+504,SG-侵占職務上持有-108-有罪,SG,侵占職務上持有,108,108,,,有罪,date,100,14,0,14,0,,2026-12-16T10:37:59,OK,0,single_phrase
+505,SG-侵占職務上持有-108-上訴駁回,SG,侵占職務上持有,108,108,,,上訴駁回,date,100,5,0,5,0,,2026-12-16T10:37:59,OK,0,single_phrase
+506,SG-侵占職務上持有-108-部分有罪部分無罪,SG,侵占職務上持有,108,108,,,部分有罪部分無罪,date,100,8,0,8,0,,2026-12-16T10:37:59,OK,0,single_phrase
+507,SG-侵占職務上持有-108-撤銷改判,SG,侵占職務上持有,108,108,,,撤銷改判,date,100,23,0,23,0,,2026-12-16T10:38:00,OK,0,single_phrase
+508,SG-侵占職務上持有-108-relevance,SG,侵占職務上持有,108,108,,,,relevance,100,50,0,50,1,,2026-12-16T10:38:00,SATURATED_SPLIT,0,single_phrase
+509,SH-侵占公款-105-107,SH,侵占公款,105,107,,,,date,100,50,35,15,1,,2026-12-16T10:38:03,SATURATED_SPLIT,35,single_phrase
+510,SH-侵占公款-108-110,SH,侵占公款,108,110,,,,date,100,50,0,50,1,,2026-12-16T10:38:04,SATURATED_SPLIT,0,single_phrase
+511,SH-侵占公款-111-113,SH,侵占公款,111,113,,,,date,100,50,39,11,1,,2026-12-16T10:38:04,SATURATED_SPLIT,39,single_phrase
+512,SH-侵占公款-114-115,SH,侵占公款,114,115,,,,date,100,46,0,46,0,,2026-12-16T10:38:04,OK,0,single_phrase
+513,SC-意圖得利擅提-106,SC,意圖得利 擅提,106,106,,,,date,100,0,0,0,0,0筆；106年度異常,2026-12-16T10:38:19,ZERO,0,multi_term_sampling
+514,SC-意圖得利擅提-107,SC,意圖得利 擅提,107,107,,,,date,100,38,0,38,0,,2026-12-16T10:38:19,OK,0,multi_term_sampling
+515,SC-意圖得利擅提-108,SC,意圖得利 擅提,108,108,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:38:19,GAP_SATURATED,0,multi_term_sampling
+516,SC-意圖得利擅提-109,SC,意圖得利 擅提,109,109,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:38:19,GAP_SATURATED,0,multi_term_sampling
+517,SC-意圖得利擅提-110,SC,意圖得利 擅提,110,110,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:38:19,GAP_SATURATED,0,multi_term_sampling
+518,SC-意圖得利擅提-111,SC,意圖得利 擅提,111,111,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:38:19,GAP_SATURATED,0,multi_term_sampling
+519,SC-意圖得利擅提-112,SC,意圖得利 擅提,112,112,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:38:19,GAP_SATURATED,0,multi_term_sampling
+520,SC-意圖得利擅提-113,SC,意圖得利 擅提,113,113,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:38:19,GAP_SATURATED,0,multi_term_sampling
+521,SC-意圖得利擅提-114,SC,意圖得利 擅提,114,114,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:38:19,GAP_SATURATED,0,multi_term_sampling
+522,SC-意圖得利擅提-115,SC,意圖得利 擅提,115,115,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T10:38:19,GAP_SATURATED,0,multi_term_sampling
+523,SH-侵占公款-105-106,SH,侵占公款,105,106,,,,date,100,50,25,25,1,,2026-12-16T10:38:23,SATURATED_SPLIT,24,single_phrase
+524,SH-侵占公款-107,SH,侵占公款,107,107,,,,date,100,50,0,50,1,,2026-12-16T10:38:23,SATURATED_SPLIT,0,single_phrase
+525,SH-侵占公款-111-112,SH,侵占公款,111,112,,,,date,100,50,32,18,1,,2026-12-16T10:38:23,SATURATED_SPLIT,32,single_phrase
+526,SG-侵占職務上持有-109-地院,SG,侵占職務上持有,109,109,,地方法院,,date,100,22,1,21,0,,2026-12-16T10:38:24,OK,1,single_phrase
+527,SG-侵占職務上持有-109-高院,SG,侵占職務上持有,109,109,,高等法院,,date,100,32,1,31,0,,2026-12-16T10:38:24,OK,1,single_phrase
+528,SG-侵占職務上持有-109-relevance,SG,侵占職務上持有,109,109,,,,relevance,100,50,0,50,1,GAP: still saturated,2026-12-16T10:38:24,GAP_SATURATED,0,single_phrase
+529,SG-侵占職務上持有-110-地院,SG,侵占職務上持有,110,110,,地方法院,,date,100,32,0,32,0,,2026-12-16T10:38:24,OK,0,single_phrase
+530,SE-出納-106,SE,貪污治罪條例 侵占 出納,106,106,,,,date,100,50,10,40,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:38:25,GAP_SATURATED,10,multi_term_sampling
+531,SE-代收-106,SE,貪污治罪條例 侵占 代收,106,106,,,,date,100,50,25,25,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:38:25,GAP_SATURATED,25,multi_term_sampling
+532,SE-保證金-106,SE,貪污治罪條例 侵占 保證金,106,106,,,,date,100,50,25,25,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:38:25,GAP_SATURATED,25,multi_term_sampling
+533,SE-代收-105,SE,貪污治罪條例 侵占 代收,105,105,,,,date,100,35,25,10,0,,2026-12-16T10:38:25,OK,22,multi_term_sampling
+534,SE-零用金-105,SE,貪污治罪條例 侵占 零用金,105,105,,,,date,100,41,20,21,0,,2026-12-16T10:38:25,OK,13,multi_term_sampling
+535,SE-保證金-105,SE,貪污治罪條例 侵占 保證金,105,105,,,,date,100,29,15,14,0,,2026-12-16T10:38:25,OK,13,multi_term_sampling
+536,SE-出納-105,SE,貪污治罪條例 侵占 出納,105,105,,,,date,100,43,9,34,0,,2026-12-16T10:38:25,OK,4,multi_term_sampling
+537,SE-罰鍰-105,SE,貪污治罪條例 侵占 罰鍰,105,105,,,,date,100,50,18,32,1,GAP: still saturated at 50; court_level/court/outcome splits NOT run (agent context limit; inline results <~25 hits flood context),2026-12-16T10:38:25,GAP_SATURATED,14,multi_term_sampling
+538,SE-規費-105,SE,貪污治罪條例 侵占 規費,105,105,,,,date,100,31,6,25,0,,2026-12-16T10:38:25,OK,3,multi_term_sampling
+539,SE-解繳-105,SE,貪污治罪條例 侵占 解繳,105,105,,,,date,100,29,1,28,0,,2026-12-16T10:38:25,OK,0,multi_term_sampling
+540,SE-繳庫-105,SE,貪污治罪條例 侵占 繳庫,105,105,,,,date,100,33,0,33,0,,2026-12-16T10:38:25,OK,0,multi_term_sampling
+541,SE-繳庫-106,SE,貪污治罪條例 侵占 繳庫,106,106,,,,date,100,0,0,0,0,UNRELIABLE ZERO: engine returns 0 for some windows although neighbouring/narrower windows return 50; not evidence of absence,2026-12-16T10:38:25,ZERO,0,multi_term_sampling
+542,SE-保管-105,SE,貪污治罪條例 侵占 保管,105,105,,,,date,100,0,0,0,0,UNRELIABLE ZERO: engine returns 0 for some windows although neighbouring/narrower windows return 50; not evidence of absence,2026-12-16T10:38:25,ZERO,0,multi_term_sampling
+543,SH-侵占公款-108-109,SH,侵占公款,108,109,,,,date,100,50,18,32,1,,2026-12-16T10:38:36,SATURATED_SPLIT,18,single_phrase
+544,SH-侵占公款-110,SH,侵占公款,110,110,,,,date,100,27,0,27,0,,2026-12-16T10:38:36,OK,0,single_phrase
+545,SH-侵占公款-113,SH,侵占公款,113,113,,,,date,100,50,0,50,1,,2026-12-16T10:38:36,SATURATED_SPLIT,0,single_phrase
+546,SG-侵占職務上持有-110-高院,SG,侵占職務上持有,110,110,,高等法院,,date,100,19,0,19,0,,2026-12-16T10:38:38,OK,0,single_phrase
+547,SG-侵占職務上持有-110-relevance,SG,侵占職務上持有,110,110,,,,relevance,100,50,0,50,1,GAP: still saturated,2026-12-16T10:38:38,GAP_SATURATED,0,single_phrase
+548,SG-侵占職務上持有-111-地院,SG,侵占職務上持有,111,111,,地方法院,,date,100,43,1,42,0,,2026-12-16T10:38:38,OK,1,single_phrase
+549,SH-侵占公款-105,SH,侵占公款,105,105,,,,date,100,38,22,16,0,,2026-12-16T15:12:16,OK,0,single_phrase
+550,SH-侵占公款-106,SH,侵占公款,106,106,,,,date,100,37,0,37,0,,2026-12-16T15:12:16,OK,0,single_phrase
+551,SH-侵占公款-108,SH,侵占公款,108,108,,,,date,100,30,9,21,0,,2026-12-16T15:12:16,OK,9,single_phrase
+552,SG-侵占職務上持有-111-高院,SG,侵占職務上持有,111,111,,高等法院,,date,100,28,1,27,0,,2026-12-16T15:12:19,OK,1,single_phrase
+553,SG-侵占職務上持有-111-relevance,SG,侵占職務上持有,111,111,,,,relevance,100,50,0,50,1,GAP: still saturated,2026-12-16T15:12:19,GAP_SATURATED,0,single_phrase
+554,SG-侵占職務上持有-112-地院,SG,侵占職務上持有,112,112,,地方法院,,date,100,38,3,35,0,,2026-12-16T15:12:19,OK,3,single_phrase
+555,SC-意圖得利截留公款-106,SC,意圖得利 截留 公款,106,106,,,,date,100,0,0,0,0,0筆；106年度異常,2026-12-16T15:12:20,ZERO,0,multi_term_sampling
+556,SC-意圖得利截留公款-107,SC,意圖得利 截留 公款,107,107,,,,date,100,41,0,41,0,,2026-12-16T15:12:20,OK,0,multi_term_sampling
+557,SC-意圖得利截留公款-108,SC,意圖得利 截留 公款,108,108,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T15:12:20,GAP_SATURATED,0,multi_term_sampling
+558,SC-意圖得利截留公款-109,SC,意圖得利 截留 公款,109,109,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T15:12:20,GAP_SATURATED,0,multi_term_sampling
+559,SC-意圖得利截留公款-110,SC,意圖得利 截留 公款,110,110,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T15:12:20,GAP_SATURATED,0,multi_term_sampling
+560,SC-意圖得利截留公款-111,SC,意圖得利 截留 公款,111,111,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T15:12:20,GAP_SATURATED,0,multi_term_sampling
+561,SC-意圖得利截留公款-112,SC,意圖得利 截留 公款,112,112,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T15:12:20,GAP_SATURATED,0,multi_term_sampling
+562,SC-意圖得利截留公款-113,SC,意圖得利 截留 公款,113,113,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T15:12:20,GAP_SATURATED,0,multi_term_sampling
+563,SC-意圖得利截留公款-114,SC,意圖得利 截留 公款,114,114,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T15:12:20,GAP_SATURATED,0,multi_term_sampling
+564,SC-意圖得利截留公款-115,SC,意圖得利 截留 公款,115,115,,,,date,100,50,0,50,1,| GAP: still saturated(上限50)；未再細分。原詞精確命中(非segmented_retry)，命中集合=§5法條附錄全文，與SC-截留公款同一集合(該查詢已做審級/outcome細分),2026-12-16T15:12:20,GAP_SATURATED,0,multi_term_sampling
+565,SH-侵占公款-109,SH,侵占公款,109,109,,,,date,100,30,0,30,0,,2026-12-16T15:12:32,OK,0,single_phrase
+566,SH-侵占公款-111,SH,侵占公款,111,111,,,,date,100,39,30,9,0,,2026-12-16T15:12:32,OK,30,single_phrase
+567,SH-侵占公款-112,SH,侵占公款,112,112,,,,date,100,44,0,44,0,,2026-12-16T15:12:32,OK,0,single_phrase
+568,SC-擅提或截留公款-105,SC,擅提或截留公款,105,105,,,,date,100,0,0,0,0,FAILED: 未執行(NOT RUN)。105年度此類查詢回傳約18筆inline全文摘要(約50KB/次)，為節省代理人上下文未跑；依107-115年度比對，本查詢命中集合與SC-截留公款同(new=0)，預期=SC-截留公款-105之18筆。returned=0非真實命中數,2026-12-16T15:12:38,FAILED,0,single_phrase
+569,SC-意圖得利擅提-105,SC,意圖得利 擅提,105,105,,,,date,100,0,0,0,0,FAILED: 未執行(NOT RUN)。105年度此類查詢回傳約18筆inline全文摘要(約50KB/次)，為節省代理人上下文未跑；依107-115年度比對，本查詢命中集合與SC-截留公款同(new=0)，預期=SC-截留公款-105之18筆。returned=0非真實命中數,2026-12-16T15:12:38,FAILED,0,multi_term_sampling
+570,SC-意圖得利截留公款-105,SC,意圖得利 截留 公款,105,105,,,,date,100,0,0,0,0,FAILED: 未執行(NOT RUN)。105年度此類查詢回傳約18筆inline全文摘要(約50KB/次)，為節省代理人上下文未跑；依107-115年度比對，本查詢命中集合與SC-截留公款同(new=0)，預期=SC-截留公款-105之18筆。returned=0非真實命中數,2026-12-16T15:12:38,FAILED,0,multi_term_sampling
+571,SC-違背法令收募稅捐-105,SC,違背法令收募稅捐,105,105,,,,date,100,0,0,0,0,FAILED: 未執行(NOT RUN)。105年度此類查詢回傳約18筆inline全文摘要(約50KB/次)，為節省代理人上下文未跑；依107-115年度比對，本查詢命中集合與SC-截留公款同(new=0)，預期=SC-截留公款-105之18筆。returned=0非真實命中數,2026-12-16T15:12:38,FAILED,0,single_phrase
+572,SG-侵占職務上持有-112-高院,SG,侵占職務上持有,112,112,,高等法院,,date,100,14,0,14,0,,2026-12-16T15:12:39,OK,0,single_phrase
+573,SG-侵占職務上持有-112-relevance,SG,侵占職務上持有,112,112,,,,relevance,100,50,0,50,1,,2026-12-16T15:12:39,SATURATED_SPLIT,0,single_phrase
+574,SG-侵占職務上持有-113-地院,SG,侵占職務上持有,113,113,,地方法院,,date,100,41,4,37,0,,2026-12-16T15:12:39,OK,4,single_phrase
+575,SH-侵占公款-107-地院,SH,侵占公款,107,107,,地方法院,,date,100,35,4,31,0,,2026-12-16T15:13:04,OK,4,single_phrase
+576,SH-侵占公款-107-高院,SH,侵占公款,107,107,,高等法院,,date,100,21,2,19,0,,2026-12-16T15:13:04,OK,2,single_phrase
+577,SH-侵占公款-107-relevance,SH,侵占公款,107,107,,,,relevance,100,50,0,50,1,,2026-12-16T15:13:04,SATURATED_SPLIT,0,single_phrase
+578,SH-侵占公款-113-地院,SH,侵占公款,113,113,,地方法院,,date,100,34,1,33,0,,2026-12-16T15:13:09,OK,1,single_phrase
+579,SK-侵占代收款-105-115,SK,侵占代收款,105,115,,,,date,100,34,32,2,0,,2026-12-16T15:14:08,OK,30,single_phrase
+580,SK-侵占零用金-105-115,SK,侵占零用金,105,115,,,,date,100,45,32,13,0,,2026-12-16T15:14:08,OK,30,single_phrase
+581,SK-未解繳公庫-105-115,SK,未解繳公庫,105,115,,,,date,100,0,0,0,0,FALLBACK,2026-12-16T15:14:08,FALLBACK,0,single_phrase
+582,SL-侵占職務上持有-109-最高,SL,侵占職務上持有,109,109,,最高法院,,date,100,3,0,3,0,,2026-12-16T15:14:09,OK,0,single_phrase
+583,SL-侵占職務上持有-110-最高,SL,侵占職務上持有,110,110,,最高法院,,date,100,2,0,2,0,,2026-12-16T15:14:09,OK,0,single_phrase
+584,SL-侵占職務上持有-111-最高,SL,侵占職務上持有,111,111,,最高法院,,date,100,1,0,1,0,,2026-12-16T15:14:09,OK,0,single_phrase
+585,SJ-竊取公有器材-105-115,SJ,竊取公有器材,105,115,,,,date,100,1,0,1,0,,2026-12-16T15:14:12,OK,0,single_phrase
+586,SJ-公用或公有器材-105-115,SJ,公用或公有器材,105,115,,,,date,100,50,0,50,1,,2026-12-16T15:14:12,SATURATED_SPLIT,0,single_phrase
+587,SJ-侵占公有財物罪-105-115,SJ,侵占公有財物罪,105,115,,,,date,100,50,3,47,1,,2026-12-16T15:14:12,SATURATED_SPLIT,1,single_phrase
+588,SK-侵占回收物-105-115,SK,侵占回收物,105,115,,,,date,100,0,0,0,0,FALLBACK,2026-12-16T15:14:22,FALLBACK,0,single_phrase
+589,SK-擅提公款罪-105-115,SK,擅提公款罪,105,115,,,,date,100,0,0,0,0,FALLBACK,2026-12-16T15:14:23,FALLBACK,0,single_phrase
+590,SK-截留公款罪-105-115,SK,截留公款罪,105,115,,,,date,100,1,0,1,0,,2026-12-16T15:14:23,OK,0,single_phrase
+591,SJ-公用或公有器材-105-110,SJ,公用或公有器材,105,110,,,,date,100,50,0,50,1,,2026-12-16T15:14:26,SATURATED_SPLIT,0,single_phrase
+592,SJ-公用或公有器材-111-115,SJ,公用或公有器材,111,115,,,,date,100,50,0,50,1,,2026-12-16T15:14:26,SATURATED_SPLIT,0,single_phrase
+593,SJ-侵占公有財物罪-105-110,SJ,侵占公有財物罪,105,110,,,,date,100,50,2,48,1,,2026-12-16T15:14:26,SATURATED_SPLIT,2,single_phrase
+594,SL-侵占職務上持有-112-最高,SL,侵占職務上持有,112,112,,最高法院,,date,100,2,0,2,0,,2026-12-16T15:14:34,OK,0,single_phrase
+595,SL-侵占職務上持有-113-高院,SL,侵占職務上持有,113,113,,高等法院,,date,100,22,4,18,0,,2026-12-16T15:14:34,OK,4,single_phrase
+596,SL-侵占職務上持有-113-最高,SL,侵占職務上持有,113,113,,最高法院,,date,100,2,0,2,0,,2026-12-16T15:14:34,OK,0,single_phrase
+597,SJ-侵占公有財物罪-111-115,SJ,侵占公有財物罪,111,115,,,,date,100,50,0,50,1,,2026-12-16T15:14:39,SATURATED_SPLIT,0,single_phrase
+598,SJ-公用或公有器材-105-107,SJ,公用或公有器材,105,107,,,,date,100,31,0,31,0,,2026-12-16T15:14:39,OK,0,single_phrase
+599,SJ-公用或公有器材-108-110,SJ,公用或公有器材,108,110,,,,date,100,50,0,50,1,,2026-12-16T15:14:39,SATURATED_SPLIT,0,single_phrase
+600,SI-侵占贓物-105-115,SI,侵占贓物,105,115,,,,date,100,20,20,0,0,,2026-12-16T15:14:40,OK,18,single_phrase
+601,SI-侵占公物-105-115,SI,侵占公物,105,115,,,,date,100,20,7,13,0,,2026-12-16T15:14:40,OK,7,single_phrase
+602,SI-侵占拾得物-105-115,SI,侵占拾得物,105,115,,,,date,100,0,0,0,0,FALLBACK,2026-12-16T15:14:40,FALLBACK,0,single_phrase
+603,SL-侵占職務上持有-114-地院,SL,侵占職務上持有,114,114,,地方法院,,date,100,34,3,31,0,,2026-12-16T15:14:48,OK,3,single_phrase
+604,SL-侵占職務上持有-114-最高,SL,侵占職務上持有,114,114,,最高法院,,date,100,5,0,5,0,,2026-12-16T15:14:48,OK,0,single_phrase
+605,SL-侵占職務上持有-115-最高,SL,侵占職務上持有,115,115,,最高法院,,date,100,3,0,3,0,,2026-12-16T15:14:48,OK,0,single_phrase
+606,SJ-公用或公有器材-108-109,SJ,公用或公有器材,108,109,,,,date,100,50,1,49,1,,2026-12-16T15:14:52,SATURATED_SPLIT,1,single_phrase
+607,SJ-公用或公有器材-110,SJ,公用或公有器材,110,110,,,,date,100,50,0,50,1,,2026-12-16T15:14:52,GAP_SATURATED,0,single_phrase
+608,SJ-公用或公有器材-111-113,SJ,公用或公有器材,111,113,,,,date,100,50,0,50,1,,2026-12-16T15:14:52,SATURATED_SPLIT,0,single_phrase
+609,SI-竊取公物-105-115,SI,竊取公物,105,115,,,,date,100,14,11,3,0,,2026-12-16T15:15:03,OK,10,single_phrase
+610,SI-侵占公有器材-105-115,SI,侵占公有器材,105,115,,,,date,100,8,1,7,0,,2026-12-16T15:15:03,OK,1,single_phrase
+611,SJ-公用或公有器材-108,SJ,公用或公有器材,108,108,,,,date,100,50,0,50,1,,2026-12-16T15:15:05,SATURATED_SPLIT,0,single_phrase
+612,SJ-公用或公有器材-109,SJ,公用或公有器材,109,109,,,,date,100,50,0,50,1,,2026-12-16T15:15:05,SATURATED_SPLIT,0,single_phrase
+613,SJ-公用或公有器材-111,SJ,公用或公有器材,111,111,,,,date,100,45,2,43,0,,2026-12-16T15:15:05,OK,2,single_phrase
+614,SL-侵占職務上持有-114-高院,SL,侵占職務上持有,114,114,,高等法院,,date,100,30,0,30,0,,2026-12-16T15:15:10,OK,0,single_phrase
+615,SL-侵占職務上持有-115-地院,SL,侵占職務上持有,115,115,,地方法院,,date,100,50,4,46,1,GAP: still saturated,2026-12-16T15:15:10,GAP_SATURATED,4,single_phrase
+616,SL-侵占職務上持有-115-高院,SL,侵占職務上持有,115,115,,高等法院,,date,100,21,2,19,0,,2026-12-16T15:15:10,OK,2,single_phrase
+617,SJ-公用或公有器材-112-113,SJ,公用或公有器材,112,113,,,,date,100,50,0,50,1,,2026-12-16T15:15:20,SATURATED_SPLIT,0,single_phrase
+618,SJ-公用或公有器材-114-115,SJ,公用或公有器材,114,115,,,,date,100,50,0,50,1,,2026-12-16T15:15:20,SATURATED_SPLIT,0,single_phrase
+619,SJ-公用或公有器材-108-地院,SJ,公用或公有器材,108,108,,地方法院,,date,100,35,0,35,0,,2026-12-16T15:15:20,OK,0,single_phrase
+620,SJ-公用或公有器材-108-高院,SJ,公用或公有器材,108,108,,高等法院,,date,100,46,0,46,0,,2026-12-16T15:15:32,OK,0,single_phrase
+621,SJ-公用或公有器材-108-最高,SJ,公用或公有器材,108,108,,最高法院,,date,100,0,0,0,0,FALLBACK,2026-12-16T15:15:32,FALLBACK,0,single_phrase
+622,SJ-公用或公有器材-112,SJ,公用或公有器材,112,112,,,,date,100,49,0,49,0,,2026-12-16T15:15:32,OK,0,single_phrase
+623,SL-侵占公款-107-最高,SL,侵占公款,107,107,,最高法院,,date,100,1,0,1,0,,2026-12-16T15:15:37,OK,0,single_phrase
+624,SL-侵占公款-113-高院,SL,侵占公款,113,113,,高等法院,,date,100,17,0,17,0,,2026-12-16T15:15:37,OK,0,single_phrase
+625,SL-侵占公款-113-最高,SL,侵占公款,113,113,,最高法院,,date,100,0,0,0,0,,2026-12-16T15:15:37,ZERO,0,single_phrase
+626,SJ-公用或公有器材-108-有罪,SJ,公用或公有器材,108,108,,,,date,100,20,0,20,0,outcome=有罪,2026-12-16T15:15:50,OK,0,single_phrase
+627,SJ-公用或公有器材-108-上訴駁回,SJ,公用或公有器材,108,108,,,,date,100,8,0,8,0,outcome=上訴駁回,2026-12-16T15:15:50,OK,0,single_phrase
+628,SJ-公用或公有器材-108-撤銷改判,SJ,公用或公有器材,108,108,,,,date,100,30,0,30,0,outcome=撤銷改判,2026-12-16T15:15:50,OK,0,single_phrase
+629,SJ-公用或公有器材-108-relevance,SJ,公用或公有器材,108,108,,,,relevance,100,50,0,50,1,,2026-12-16T15:16:04,SATURATED_SPLIT,0,single_phrase
+630,SJ-公用或公有器材-113,SJ,公用或公有器材,113,113,,,,date,100,49,0,49,0,,2026-12-16T15:16:04,OK,0,single_phrase
+631,SJ-公用或公有器材-114,SJ,公用或公有器材,114,114,,,,date,100,50,0,50,1,,2026-12-16T15:16:04,GAP_SATURATED,0,single_phrase
+632,SIV-侵占贓物-105-107,SIV,侵占贓物,105,107,,,,default,50,2,0,2,0,,2026-12-16T15:16:15,OK,0,single_phrase
+633,SIV-侵占贓物-108-110,SIV,侵占贓物,108,110,,,,default,50,11,5,6,0,,2026-12-16T15:16:15,OK,5,single_phrase
+634,SIV-侵占贓物-111-113,SIV,侵占贓物,111,113,,,,default,50,6,2,4,0,,2026-12-16T15:16:15,OK,2,single_phrase
+635,SJ-公用或公有器材-115,SJ,公用或公有器材,115,115,,,,date,100,50,0,50,1,,2026-12-16T15:16:17,GAP_SATURATED,0,single_phrase
+636,SJ-公用或公有器材-109-地院,SJ,公用或公有器材,109,109,,地方法院,,date,100,39,0,39,0,,2026-12-16T15:16:17,OK,0,single_phrase
+637,SJ-公用或公有器材-109-高院,SJ,公用或公有器材,109,109,,高等法院,,date,100,27,0,27,0,,2026-12-16T15:16:17,OK,0,single_phrase
+638,SIV-侵占贓物-114-115,SIV,侵占贓物,114,115,,,,default,50,11,3,8,0,,2026-12-16T15:16:33,OK,3,single_phrase
+639,SIV-侵占公物-105-107,SIV,侵占公物,105,107,,,,default,50,12,8,4,0,,2026-12-16T15:16:33,OK,7,single_phrase
+640,SJ-公用或公有器材-109-最高,SJ,公用或公有器材,109,109,,最高法院,,date,100,0,0,0,0,FALLBACK,2026-12-16T15:16:33,FALLBACK,0,single_phrase
+641,SJ-公用或公有器材-109-有罪,SJ,公用或公有器材,109,109,,,有罪,date,100,27,0,27,0,,2026-12-16T15:16:34,OK,0,single_phrase
+642,SJ-公用或公有器材-109-relevance,SJ,公用或公有器材,109,109,,,,relevance,100,50,0,50,1,GAP: still saturated,2026-12-16T15:16:34,GAP_SATURATED,0,single_phrase
+643,SJ-公用或公有器材-108-relevance-gapnote,SJ,公用或公有器材,108,108,,,,relevance,100,0,0,0,0,GAP: still saturated (see SJ-公用或公有器材-108-relevance),2026-12-16T15:16:34,GAP_SATURATED,0,single_phrase
+644,SM-侵佔公有財物-105-115,SM,侵佔公有財物,105,115,,,,date,100,0,1,49,0,"FALLBACK (segmented_retry 侵佔 公有 財物; 50 noisy hits ingested, 1 new)",2026-12-16T15:16:38,FALLBACK,0,single_phrase
+645,SJ-竊取公有財物罪-105-115,SJ,竊取公有財物罪,105,115,,,,date,100,44,1,43,0,,2026-12-16T15:16:43,OK,1,single_phrase
+646,SJ-侵占職務上持有非公用私有財物罪-105-115,SJ,侵占職務上持有之非公用私有財物罪,105,115,,,,date,100,50,0,50,1,,2026-12-16T15:16:43,SATURATED_SPLIT,0,single_phrase
+647,SIV-侵占公物-108-110,SIV,侵占公物,108,110,,,,default,50,8,5,3,0,,2026-12-16T15:16:52,OK,5,single_phrase
+648,SIV-侵占公物-111-113,SIV,侵占公物,111,113,,,,default,50,16,7,9,0,,2026-12-16T15:16:52,OK,7,single_phrase
+649,SIV-侵占公物-114-115,SIV,侵占公物,114,115,,,,default,50,6,2,4,0,,2026-12-16T15:16:59,OK,2,single_phrase
+650,SM-侵佔公用財物-105-115,SM,侵佔公用財物,105,115,,,,date,100,0,0,0,0,"FALLBACK (segmented_retry -> 侵佔 公用 財物, 50 noisy hits not ingested)",2026-12-16T15:17:00,FALLBACK,0,single_phrase
+651,SN-侵占公有財物罪-105-107,SN,侵占公有財物罪,105,107,,,,date,50,50,2,48,1,,2026-12-16T15:17:16,SATURATED_SPLIT,2,single_phrase
+652,SM-意圖得利擅提-105-105,SM,意圖得利 擅提,105,105,,,,date,100,18,0,18,0,multi-term spaced query (sampling),2026-12-16T15:17:22,OK,0,multi_term_sampling
+653,SN-侵占公有財物罪-108-110,SN,侵占公有財物罪,108,110,,,,date,50,50,0,50,1,,2026-12-16T15:17:23,SATURATED_SPLIT,0,single_phrase
+654,SM-擅提或截留公款-105-105,SM,擅提或截留公款,105,105,,,,date,100,18,0,18,0,,2026-12-16T15:17:29,OK,0,single_phrase
+655,SN-侵占公有財物罪-111-113,SN,侵占公有財物罪,111,113,,,,date,50,50,3,47,1,,2026-12-16T15:17:29,SATURATED_SPLIT,3,single_phrase
+656,SN-侵占公有財物罪-114-115,SN,侵占公有財物罪,114,115,,,,date,50,50,0,50,1,,2026-12-16T15:17:34,SATURATED_SPLIT,0,single_phrase
+657,SM-違背法令收募稅捐-105-105,SM,違背法令收募稅捐,105,105,,,,date,100,18,0,18,0,,2026-12-16T15:17:40,OK,0,single_phrase
+658,SM-意圖得利截留公款-105-105,SM,意圖得利 截留 公款,105,105,,,,date,100,18,0,18,0,,2026-12-16T15:17:40,OK,0,multi_term_sampling
+659,SN-侵占公有財物罪-105,SN,侵占公有財物罪,105,105,,,,date,50,42,3,39,0,,2026-12-16T15:17:41,OK,1,single_phrase
+660,SN-侵占公有財物罪-106,SN,侵占公有財物罪,106,106,,,,date,50,25,0,25,0,,2026-12-16T15:17:45,OK,0,single_phrase
+661,SN-侵占公有財物罪-107,SN,侵占公有財物罪,107,107,,,,date,50,25,0,25,0,,2026-12-16T15:17:50,OK,0,single_phrase
+662,SN-侵占公有財物罪-108,SN,侵占公有財物罪,108,108,,,,date,50,19,0,19,0,,2026-12-16T15:18:09,OK,0,single_phrase
+663,SN-侵占公有財物罪-109,SN,侵占公有財物罪,109,109,,,,date,50,19,1,18,0,,2026-12-16T15:18:26,OK,1,single_phrase
+664,SN-侵占公有財物罪-110,SN,侵占公有財物罪,110,110,,,,date,50,38,0,38,0,,2026-12-16T15:18:34,OK,0,single_phrase
+665,SN-侵占公有財物罪-111,SN,侵占公有財物罪,111,111,,,,date,50,33,1,32,0,,2026-12-16T15:18:39,OK,1,single_phrase
+666,SN-侵占公有財物罪-112,SN,侵占公有財物罪,112,112,,,,date,50,23,0,23,0,,2026-12-16T15:18:44,OK,0,single_phrase
+667,SN-侵占公有財物罪-113,SN,侵占公有財物罪,113,113,,,,date,50,20,0,20,1,,2026-12-16T15:18:55,GAP_SATURATED,0,single_phrase
+668,SN-侵占公有財物罪-114,SN,侵占公有財物罪,114,114,,,,date,50,21,0,21,0,,2026-12-16T15:19:05,OK,0,single_phrase
+669,SN-侵占公有財物罪-115,SN,侵占公有財物罪,115,115,,,,date,50,34,0,34,0,,2026-12-16T15:19:09,OK,0,single_phrase
+670,SN-侵占職務上持有之非公用私有財物罪-105-110,SN,侵占職務上持有之非公用私有財物罪,105,110,,,,date,50,50,0,50,1,,2026-12-16T15:19:16,SATURATED_SPLIT,0,single_phrase
+671,SN-侵占職務上持有之非公用私有財物罪-111-115,SN,侵占職務上持有之非公用私有財物罪,111,115,,,,date,50,50,0,50,1,,2026-12-16T15:19:21,SATURATED_SPLIT,0,single_phrase
+672,SN-侵占職務上持有之非公用私有財物罪-105-107,SN,侵占職務上持有之非公用私有財物罪,105,107,,,,date,50,31,2,29,0,,2026-12-16T15:19:28,OK,0,single_phrase
+673,SN-侵占職務上持有之非公用私有財物罪-108-110,SN,侵占職務上持有之非公用私有財物罪,108,110,,,,date,50,44,0,44,0,,2026-12-16T15:19:33,OK,0,single_phrase
+674,SN-侵占職務上持有之非公用私有財物罪-111-113,SN,侵占職務上持有之非公用私有財物罪,111,113,,,,date,50,50,0,50,1,,2026-12-16T15:19:38,SATURATED_SPLIT,0,single_phrase
+675,SN-侵占職務上持有之非公用私有財物罪-114-115,SN,侵占職務上持有之非公用私有財物罪,114,115,,,,date,50,37,0,37,0,,2026-12-16T15:19:44,OK,0,single_phrase
+676,SN-侵占職務上持有之非公用私有財物罪-111,SN,侵占職務上持有之非公用私有財物罪,111,111,,,,date,50,25,0,25,0,,2026-12-16T15:20:00,OK,0,single_phrase
+677,SN-侵占職務上持有之非公用私有財物罪-112,SN,侵占職務上持有之非公用私有財物罪,112,112,,,,date,50,14,0,14,0,,2026-12-16T15:20:09,OK,0,single_phrase
+678,SN-侵占職務上持有之非公用私有財物罪-113,SN,侵占職務上持有之非公用私有財物罪,113,113,,,,date,50,18,0,18,0,,2026-12-16T15:20:20,OK,0,single_phrase
