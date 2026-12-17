@@ -8,12 +8,12 @@ License: CC BY 4.0
 
 ## 版本
 
-| 版本 | 位置 | 樣本 | Git tag |
+| 版本 | 位置 | 樣本 | 固定版本連結（commit） |
 |---|---|---|---|
-| 第一輪 v1.0.0 | repository 根目錄（以下各節） | 39 件／42 actor-case；codebook v2.2 | [`v1.0.0`](https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study/tree/v1.0.0) |
-| 第二輪 v2.0.0 | [`round2/`](round2/README.md) | 73 件／83 actor-case／89 符合資格事件；codebook v3.0-final；研究期間 2016-08-01～2026-07-31 | [`v2.0.0`](https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study/tree/v2.0.0/round2) |
+| 第一輪 v1.0.0 | repository 根目錄（以下各節） | 39 件／42 actor-case；codebook v2.2 | [`1e72520`](https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study/tree/1e725209baac544b5b89bd2a4091f6c6b4e75563) |
+| 第二輪 v2.0.0 | [`round2/`](round2/README.md) | 73 件／83 actor-case／89 符合資格事件；codebook v3.0-final；研究期間 2016-08-01～2026-07-31 | [`3d49060`](https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study/tree/3d490602d7a2ba51e5f0c606fa4013ccb5c039dd/round2) |
 
-第二輪為本研究最終分析資料版本，與第一輪的期間、納入規則與分析單位不同，兩輪數字不宜直接相減比較。第二輪說明、重現程式與引用方式見 [`round2/README.md`](round2/README.md)。以下各節描述第一輪資料，內容與 v1.0.0 相同。
+第二輪為本研究最終分析資料版本，與第一輪的期間、納入規則與分析單位不同，兩輪數字不宜直接相減比較。第二輪說明、重現程式與引用方式見 [`round2/README.md`](round2/README.md)。以下各節描述第一輪資料，內容與 v1.0.0 相同。論文引用時請以上表的 commit 連結指明版本；main 分支日後可能更新。
 
 ## Overview
 
@@ -85,4 +85,4 @@ License: CC BY 4.0
 
 第二輪：
 
-> 杜雅涵. (2026). *taiwan-public-sector-corruption-opportunity-study* (Version 2.0.0) [Data set]. GitHub. https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study/tree/v2.0.0/round2
+> 杜雅涵. (2026). *taiwan-public-sector-corruption-opportunity-study* (Version 2.0.0) [Data set]. GitHub. https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study/tree/3d490602d7a2ba51e5f0c606fa4013ccb5c039dd/round2

@@ -121,16 +121,16 @@ python3 code/reproduce_tables.py
 
 目前沒有正式發表資訊，也沒有 DOI。建議暫以下列格式引用第二輪資料，作者欄請依正式署名調整：
 
-> 杜雅涵. (2026). *taiwan-public-sector-corruption-opportunity-study* (Version 2.0.0) [Data set]. GitHub. https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study/tree/v2.0.0/round2
+> 杜雅涵. (2026). *taiwan-public-sector-corruption-opportunity-study* (Version 2.0.0) [Data set]. GitHub. https://github.com/andreaduh16-dotcom/taiwan-public-sector-corruption-opportunity-study/tree/3d490602d7a2ba51e5f0c606fa4013ccb5c039dd/round2
 
 版本識別：
 
 | 項目 | 值 |
 |---|---|
-| 資料版本 | v2.0.0（Git tag `v2.0.0`） |
+| 資料版本 | v2.0.0（commit `3d490602d7a2ba51e5f0c606fa4013ccb5c039dd`） |
 | 分析資料版本 | Phase 3.6.1（研究者核定之最終分析資料版本） |
 | 編碼書 | v3.0-final（版本識別碼 v3.0-final-2026-12-18）＋修訂註記 a1、a2 |
 | 分析程式 | p361-analysis-v1.2-2026-12-17；公開重現程式 public-reproduce-v1.0 |
-| 第一輪 | v1.0.0（Git tag `v1.0.0`，repository 根目錄） |
+| 第一輪 | v1.0.0（commit `1e725209baac544b5b89bd2a4091f6c6b4e75563`，repository 根目錄） |
 
-論文中引用數字時，建議註明「v2.0.0、Phase 3.6.1」，並以 tag 連結（不以 main 分支連結），因 main 分支日後可能更新。
+論文中引用數字時，建議註明「v2.0.0、Phase 3.6.1」，並以上列 commit 連結（不以 main 分支連結），因 main 分支日後可能更新。
